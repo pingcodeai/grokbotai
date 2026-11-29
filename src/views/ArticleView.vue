@@ -83,7 +83,7 @@ watchEffect(() => {
         </div>
       </header>
 
-      <figure v-if="article.image" class="article-hero-image">
+      <figure v-if="article.image" class="article-hero-image" :class="{ 'article-hero-contain': article.slug === 'grok-bot-memory-skill-work-files' }">
         <img :src="article.image" :alt="article.imageAlt" loading="eager" fetchpriority="high" decoding="async" />
         <figcaption>GROK BOT FIELD NOTES — {{ article.number }}</figcaption>
       </figure>

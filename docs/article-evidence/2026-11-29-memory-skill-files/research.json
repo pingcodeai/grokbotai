@@ -1,0 +1,62 @@
+{
+  "title": "Grok Bot 为什么总忘记？把记忆、Skill 和工作文件分清楚",
+  "language": "zh-CN",
+  "status": "completed-article-five-screenshots-and-cover",
+  "sources": [
+    {
+      "url": "https://docs.x.ai/grok-bot/bots",
+      "supports": [
+        "个人 Bot 的长期规则通过聊天修改；不再有 description 设置页",
+        "各 Bot 有自己的记忆，部分用户基础事实共享",
+        "个人 Bot 没有记忆查看界面，可在聊天中询问、纠正",
+        "重置对话保留记忆"
+      ]
+    },
+    {
+      "url": "https://docs.x.ai/grok-bot/skills-routines-and-automations",
+      "supports": [
+        "Skill 保存可复用流程、输入、验证、输出和边界",
+        "私有 Skill 库跨 Bot 共享，但需检查当前 Bot 是否启用及所需应用访问",
+        "Routine 决定何时运行"
+      ]
+    },
+    {
+      "url": "https://docs.x.ai/grok-bot/files-and-results",
+      "supports": [
+        "指定附件用途和交付文件",
+        "Bot 可以读取其他 Bot 保存在 /workspace 的文件",
+        "Library 和共享工作目录需要区分"
+      ]
+    },
+    {
+      "url": "https://docs.x.ai/grok-bot/how-grok-bot-works",
+      "supports": [
+        "变化的价格与预算应重新查询",
+        "长期规则与单次指令应区分"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/GrokBot/comments/1y7r9zu/the_journey_to_save_tokens_and_keep_memory/",
+      "role": "选题背景，仅属用户经验，不能证明产品机制或节省额度比例"
+    }
+  ],
+  "referenceStyle": [
+    "docs/article-evidence/2026-11-26-daily-work-brief/article.md",
+    "src/content/articles.ts"
+  ],
+  "testPlan": [
+    "创建独立演示 Bot，不改已有工作 Bot 的记忆",
+    "保存虚构项目的长期输出偏好，询问本次记住的内容",
+    "使用虚构项目状态资料完成一次整理并核对缺失项",
+    "将已验收的方法保存为具名 Skill，核对保存或启用状态，再使用新材料调用",
+    "把变化的事实保存为独立项目文件；明确路径、版本和读取范围；用更新后的资料测试旧状态纠正",
+    "截图裁去私人侧栏和无关对话；逐张核对后用于正文"
+  ],
+  "unverified": [
+    "跨对话与长期记忆",
+    "其他 Bot 调用",
+    "底层 Skill 加载日志",
+    "定时执行与额度节省"
+  ],
+  "uiHandoff": "用户已明确允许读取并截图整个窗口；交付截图均裁去私人内容。"
+}
