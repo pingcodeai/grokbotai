@@ -930,6 +930,13 @@
   font: 10px var(--mono);
 }
 
+/* Preserve the cover's complete typography on desktop and mobile. */
+.article-hero-image.article-hero-contain img {
+  aspect-ratio: auto;
+  max-height: none;
+  object-fit: contain;
+}
+
 .reading-layout {
   max-width: 1050px;
   margin: 35px auto 65px;

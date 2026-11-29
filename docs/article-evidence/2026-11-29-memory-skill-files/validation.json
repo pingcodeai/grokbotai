@@ -1,0 +1,12 @@
+[
+  {
+    "label": "desktop",
+    "images": 5,
+    "horizontalOverflow": false
+  },
+  {
+    "label": "mobile",
+    "images": 5,
+    "horizontalOverflow": false
+  }
+]
