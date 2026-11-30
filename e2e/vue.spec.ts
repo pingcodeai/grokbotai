@@ -121,9 +121,15 @@ test('publishes about page and absolute open graph images', async ({ request }) 
 
   const article = await request.get('/article/grok-bot-x-plugin-private-data-troubleshooting/')
   const articleHtml = await article.text()
-  expect(articleHtml).toContain(
-    'property="og:image" content="https://grokbotai.fun/images/grok-bot-x-plugin-private-data-troubleshooting-cover.webp"',
-  )
+  const cover = publishedArticles.find(
+    (item) => item.slug === 'grok-bot-x-plugin-private-data-troubleshooting',
+  )?.image
+  expect(cover).toBeTruthy()
+  const absoluteCover = new URL(cover!, 'https://grokbotai.fun').href
+  expect(articleHtml).toContain(`property="og:image" content="${absoluteCover}"`)
+  const coverResponse = await request.get(cover!)
+  expect(coverResponse.ok()).toBeTruthy()
+  expect(coverResponse.headers()['content-type']).toContain('image/webp')
   expect(articleHtml).toContain('property="og:image:type" content="image/webp"')
 })
 
