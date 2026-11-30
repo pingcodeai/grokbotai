@@ -3,7 +3,7 @@
 日期：2026-11-29。环境：Windows 本地 Grok Bot 中文客户端。
 
 文章源稿：article.md。站内地址：/article/grok-bot-memory-skill-work-files/。
-配图位于 public/images/grok-bot-memory-skill-files/，均为真实窗口截图裁剪，未重绘界面文字。
+正文配图已上传 CF，地址见 uploaded.json，均为真实窗口截图裁剪，未重绘界面文字。
 
 ## 实际操作
 
@@ -43,4 +43,8 @@ Bot 已改名为“项目资料助手”，Skill 已改名为“青禾项目状�
 正文和图注已移除用户不希望出现的命名字样。
 重新确认四项输出规则，更新图1；重新截图 Skill 详情，更新图3；新版状态图仅聚焦表格与差异说明。
 移除包含旧名称的保存回复图，正文目前为五张配图。旧过程仍属历史实测，未改写截图文字。
-新封面使用内置 image_gen 生成，文件位于 public/images/grok-bot-memory-skill-files/cover.png，完整提示词见 cover-prompt.txt。
+新封面使用内置 image_gen 生成，已转换 WebP 并上传 CF，地址见 uploaded.json，完整提示词见 cover-prompt.txt。
+
+## CF 图片迁移
+
+封面及五张正文配图已转为 WebP，保留原像素尺寸。上传后逐张下载校验 SHA-256 一致，再同步文章与源稿引用并移除本地 PNG。
