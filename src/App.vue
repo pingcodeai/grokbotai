@@ -4,12 +4,12 @@ import { RouterLink, RouterView } from 'vue-router'
 const footerQrCodes = [
   {
     label: '公众号',
-    src: '/images/grok-bot-public-account-qr.webp',
+    src: 'https://img.yjfan.top/site-assets/migrated/public/images/grok-bot-public-account-qr-090197312f33.webp',
     alt: 'Grok Bot 实验室公众号二维码',
   },
   {
     label: '视频号',
-    src: '/images/grok-bot-video-account-qr.webp',
+    src: 'https://img.yjfan.top/site-assets/migrated/public/images/grok-bot-video-account-qr-e819b8042d97.webp',
     alt: 'Grok Bot 实验室视频号二维码',
   },
 ]
