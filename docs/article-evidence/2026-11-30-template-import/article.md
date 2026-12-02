@@ -18,7 +18,7 @@ Grok Bot 的模板链接可以打开预览，再添加成你账号里的一个 B
 
 我们最后选择的是 Imogen，作者标注为 Kent C. Dodds。模板介绍写得很具体：为图片生成简短、可复制的替代文字，突出画面里的重要内容，帮助无法看到图片的读者理解画面。
 
-[![Grok Bot客户端中的Imogen模板预览，显示上下文和添加Bot按钮](https://img.yjfan.top/article-images/2026-11-30/grok-bot-template-import-guide/grok-execution/01-preview-97b39df2131e.webp)](https://img.yjfan.top/article-images/2026-11-30/grok-bot-template-import-guide/grok-execution/01-preview-97b39df2131e.webp)
+[![Grok Bot客户端中的Imogen模板预览，显示上下文和添加Bot按钮](https://cdn.pingcode.ai/site/gb/article-images/2026-11-30/grok-bot-template-import-guide/grok-execution/01-preview-97b39df2131e.webp)](https://cdn.pingcode.ai/site/gb/article-images/2026-11-30/grok-bot-template-import-guide/grok-execution/01-preview-97b39df2131e.webp)
 
 *图1：客户端中的模板预览。这个模板只显示“上下文”，没有列出 Routine 或应用集成。*
 
@@ -40,7 +40,7 @@ Grok Bot 的模板链接可以打开预览，再添加成你账号里的一个 B
 
 在 Imogen 预览中点击“上下文”，可以看到原始指令和记忆。它要求生成简短的图片替代文字，并倾向于只输出一块可复制文本，不罗列全部细节。
 
-[![Imogen模板的上下文面板，展示图片描述指令与记忆](https://img.yjfan.top/article-images/2026-11-30/grok-bot-template-import-guide/grok-execution/02-instructions-183c60a0cf36.webp)](https://img.yjfan.top/article-images/2026-11-30/grok-bot-template-import-guide/grok-execution/02-instructions-183c60a0cf36.webp)
+[![Imogen模板的上下文面板，展示图片描述指令与记忆](https://cdn.pingcode.ai/site/gb/article-images/2026-11-30/grok-bot-template-import-guide/grok-execution/02-instructions-183c60a0cf36.webp)](https://cdn.pingcode.ai/site/gb/article-images/2026-11-30/grok-bot-template-import-guide/grok-execution/02-instructions-183c60a0cf36.webp)
 
 *图2：导入前检查模板指令与记忆，右下角是“添加 Bot”。截图已裁去其他对话。*
 
@@ -62,7 +62,7 @@ Grok Bot 的模板链接可以打开预览，再添加成你账号里的一个 B
 
 Bot 随后复述了这些要求。
 
-[![向Imogen补充简体中文和字数要求，Bot确认处理范围](https://img.yjfan.top/article-images/2026-11-30/grok-bot-template-import-guide/grok-execution/03-customize-d29a0914db03.webp)](https://img.yjfan.top/article-images/2026-11-30/grok-bot-template-import-guide/grok-execution/03-customize-d29a0914db03.webp)
+[![向Imogen补充简体中文和字数要求，Bot确认处理范围](https://cdn.pingcode.ai/site/gb/article-images/2026-11-30/grok-bot-template-import-guide/grok-execution/03-customize-d29a0914db03.webp)](https://cdn.pingcode.ai/site/gb/article-images/2026-11-30/grok-bot-template-import-guide/grok-execution/03-customize-d29a0914db03.webp)
 
 *图3：向导入的 Bot 说明中文博客的使用要求，并核对它如何理解。*
 
@@ -78,7 +78,7 @@ Bot 随后复述了这些要求。
 
 > 「上下文」页面上方为带两白点的紫色椭圆，下方是指令和记忆文字，右下角有「添加 Bot」按钮。
 
-[![Imogen根据上传截图生成第一版中文替代文字](https://img.yjfan.top/article-images/2026-11-30/grok-bot-template-import-guide/grok-execution/04-first-result-f6ee58e970c1.webp)](https://img.yjfan.top/article-images/2026-11-30/grok-bot-template-import-guide/grok-execution/04-first-result-f6ee58e970c1.webp)
+[![Imogen根据上传截图生成第一版中文替代文字](https://cdn.pingcode.ai/site/gb/article-images/2026-11-30/grok-bot-template-import-guide/grok-execution/04-first-result-f6ee58e970c1.webp)](https://cdn.pingcode.ai/site/gb/article-images/2026-11-30/grok-bot-template-import-guide/grok-execution/04-first-result-f6ee58e970c1.webp)
 
 *图4：上传截图后的首次结果。它使用中文描述了可见内容，但重点偏向图标。*
 
@@ -103,7 +103,7 @@ Bot 随后复述了这些要求。
 
 > 导入前查看模板指令与记忆，右下角有「添加 Bot」按钮。
 
-[![指出描述重点后，Imogen返回以指令与记忆检查为重点的说明](https://img.yjfan.top/article-images/2026-11-30/grok-bot-template-import-guide/grok-execution/05-refined-result-667ed268b70c.webp)](https://img.yjfan.top/article-images/2026-11-30/grok-bot-template-import-guide/grok-execution/05-refined-result-667ed268b70c.webp)
+[![指出描述重点后，Imogen返回以指令与记忆检查为重点的说明](https://cdn.pingcode.ai/site/gb/article-images/2026-11-30/grok-bot-template-import-guide/grok-execution/05-refined-result-667ed268b70c.webp)](https://cdn.pingcode.ai/site/gb/article-images/2026-11-30/grok-bot-template-import-guide/grok-execution/05-refined-result-667ed268b70c.webp)
 
 *图5：给出具体反馈后，Bot 将说明重点改为模板检查操作。*
 

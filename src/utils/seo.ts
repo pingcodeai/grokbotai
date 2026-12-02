@@ -20,7 +20,7 @@ interface PageSeo {
 
 export const SITE_ORIGIN = 'https://grokbotai.fun'
 export const SITE_NAME = 'Grok Bot 实验室'
-const DEFAULT_IMAGE = new URL('https://img.yjfan.top/site-assets/migrated/public/images/grok-bot-workflow-7feeae3d5c55.jpg', SITE_ORIGIN).href
+const DEFAULT_IMAGE = new URL('https://cdn.pingcode.ai/site/gb/site-assets/migrated/public/images/grok-bot-workflow-7feeae3d5c55.jpg', SITE_ORIGIN).href
 const ORGANIZATION_ID = `${SITE_ORIGIN}/#organization`
 const WEBSITE_ID = `${SITE_ORIGIN}/#website`
 
@@ -50,7 +50,7 @@ export function setPageSeo({
     '@id': ORGANIZATION_ID,
     name: SITE_NAME,
     url: SITE_ORIGIN,
-    logo: { '@type': 'ImageObject', url: new URL('https://img.yjfan.top/site-assets/migrated/public/grok-bot-icon-7835d84c0a99.svg', SITE_ORIGIN).href },
+    logo: { '@type': 'ImageObject', url: new URL('https://cdn.pingcode.ai/site/gb/site-assets/migrated/public/grok-bot-icon-7835d84c0a99.svg', SITE_ORIGIN).href },
     sameAs: ['https://github.com/pingcodeai/grokbotai'],
   }
   const website = {

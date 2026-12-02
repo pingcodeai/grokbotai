@@ -39,7 +39,7 @@
 
 Bot 首次返回“已记住”后，我们又要求它只列出语言、列名、缺失信息和讨论状态四项规则。下面是这次确认的实际回复。
 
-[![Grok Bot 返回已记住长期输出规则的回复](https://img.yjfan.top/article-images/2026-11-30/grok-bot-memory-skill-work-files/grok-execution/01-memory-rules-fcc906cdf24a.webp)](https://img.yjfan.top/article-images/2026-11-30/grok-bot-memory-skill-work-files/grok-execution/01-memory-rules-fcc906cdf24a.webp)
+[![Grok Bot 返回已记住长期输出规则的回复](https://cdn.pingcode.ai/site/gb/article-images/2026-11-30/grok-bot-memory-skill-work-files/grok-execution/01-memory-rules-fcc906cdf24a.webp)](https://cdn.pingcode.ai/site/gb/article-images/2026-11-30/grok-bot-memory-skill-work-files/grok-execution/01-memory-rules-fcc906cdf24a.webp)
 
 *图1：再次确认的四项输出规则，没有列出个人背景信息。*
 
@@ -62,7 +62,7 @@ Bot 首次返回“已记住”后，我们又要求它只列出语言、列名�
 
 实际结果沿用了四列结构。FAQ 初稿被列为已完成；链接校对的负责人写成待确认；增加英文版仍是尚未决定实施。
 
-[![Grok Bot 根据青禾帮助页第一份记录整理项目状态表](https://img.yjfan.top/article-images/2026-11-30/grok-bot-memory-skill-work-files/grok-execution/02-first-result-599971c8e355.webp)](https://img.yjfan.top/article-images/2026-11-30/grok-bot-memory-skill-work-files/grok-execution/02-first-result-599971c8e355.webp)
+[![Grok Bot 根据青禾帮助页第一份记录整理项目状态表](https://cdn.pingcode.ai/site/gb/article-images/2026-11-30/grok-bot-memory-skill-work-files/grok-execution/02-first-result-599971c8e355.webp)](https://cdn.pingcode.ai/site/gb/article-images/2026-11-30/grok-bot-memory-skill-work-files/grok-execution/02-first-result-599971c8e355.webp)
 
 *图2：未再次指定列名，返回结果仍采用约定格式，并保留输入中的不确定信息。*
 
@@ -94,7 +94,7 @@ Skill 应当保留方法里的判断规则。换成另一个项目，它仍然�
 
 我们点击回复里的 Skill 名称，打开详情。界面显示“私有技能”，并有名称、描述和指令字段。指令确实要求使用本次指定的来源，不凭记忆补全，也没有把小林和 FAQ 的旧状态写进流程。
 
-[![打开私有 Skill 详情核对名称描述和指令](https://img.yjfan.top/article-images/2026-11-30/grok-bot-memory-skill-work-files/grok-execution/05-skill-details-ff6e0ea27c47.webp)](https://img.yjfan.top/article-images/2026-11-30/grok-bot-memory-skill-work-files/grok-execution/05-skill-details-ff6e0ea27c47.webp)
+[![打开私有 Skill 详情核对名称描述和指令](https://cdn.pingcode.ai/site/gb/article-images/2026-11-30/grok-bot-memory-skill-work-files/grok-execution/05-skill-details-ff6e0ea27c47.webp)](https://cdn.pingcode.ai/site/gb/article-images/2026-11-30/grok-bot-memory-skill-work-files/grok-execution/05-skill-details-ff6e0ea27c47.webp)
 
 *图3：保存后的私有 Skill 名称、描述与指令。*
 
@@ -129,13 +129,13 @@ Skill 应当保留方法里的判断规则。换成另一个项目，它仍然�
 
 Bot 返回了文件附件和新表格。回复中说明：使用中文名称调用 Skill 没有匹配到，后来用已保存的 Skill 编号加载成功。这是它对调用过程的说明；我们独立检查到的是前面已保存的 Skill 配置，以及这里返回的结果。
 
-[![Grok Bot 返回新版项目表格及与旧记录的差异](https://img.yjfan.top/article-images/2026-11-30/grok-bot-memory-skill-work-files/grok-execution/06-file-result-febb43cc2fe1.webp)](https://img.yjfan.top/article-images/2026-11-30/grok-bot-memory-skill-work-files/grok-execution/06-file-result-febb43cc2fe1.webp)
+[![Grok Bot 返回新版项目表格及与旧记录的差异](https://cdn.pingcode.ai/site/gb/article-images/2026-11-30/grok-bot-memory-skill-work-files/grok-execution/06-file-result-febb43cc2fe1.webp)](https://cdn.pingcode.ai/site/gb/article-images/2026-11-30/grok-bot-memory-skill-work-files/grok-execution/06-file-result-febb43cc2fe1.webp)
 
 *图4：链接校对已变为“小周、已完成”，来源列列出了 v2 文件路径与对应条目。*
 
 我们继续点开文件路径，客户端短暂加载后显示了正文。文件中的三条记录与指定内容一致，第二条确实是“链接校对已完成，负责人小周”。
 
-[![Grok Bot 客户端打开 status-v2.md 显示新版三条项目记录](https://img.yjfan.top/article-images/2026-11-30/grok-bot-memory-skill-work-files/grok-execution/07-file-preview-6a604a574d12.webp)](https://img.yjfan.top/article-images/2026-11-30/grok-bot-memory-skill-work-files/grok-execution/07-file-preview-6a604a574d12.webp)
+[![Grok Bot 客户端打开 status-v2.md 显示新版三条项目记录](https://cdn.pingcode.ai/site/gb/article-images/2026-11-30/grok-bot-memory-skill-work-files/grok-execution/07-file-preview-6a604a574d12.webp)](https://cdn.pingcode.ai/site/gb/article-images/2026-11-30/grok-bot-memory-skill-work-files/grok-execution/07-file-preview-6a604a574d12.webp)
 
 *图5：实际文件预览。最初附件卡曾提示无法读取，打开后经过加载显示了正文；最终以这个可读状态核对内容。*
 

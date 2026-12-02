@@ -8,7 +8,7 @@
 
 这次在网页版搜索框输入“桌面收纳”，提交后进入搜索结果页。页面出现了桌面布置、收纳架和梳妆台整理等内容，也显示“桌上东西太多怎么收纳”“桌面收纳思路”等相关搜索提示。
 
-[![小红书网页版桌面收纳搜索结果](https://img.yjfan.top/article-images/2026-12-01/xiaohongshu-skills-practice/grok-execution/00-xhs-search-6c44775fa1d0.webp)](https://img.yjfan.top/article-images/2026-12-01/xiaohongshu-skills-practice/grok-execution/00-xhs-search-6c44775fa1d0.webp)
+[![小红书网页版桌面收纳搜索结果](https://cdn.pingcode.ai/site/gb/article-images/2026-12-01/xiaohongshu-skills-practice/grok-execution/00-xhs-search-6c44775fa1d0.webp)](https://cdn.pingcode.ai/site/gb/article-images/2026-12-01/xiaohongshu-skills-practice/grok-execution/00-xhs-search-6c44775fa1d0.webp)
 
 *图1：实际检索页面，只用于观察选题和呈现方式，没有发布笔记。*
 
@@ -52,7 +52,7 @@ Grok Bot 可以根据你提供的材料整理提纲、起标题、改写草稿�
 
 实际回复给出三个方向：按文具种类分区、无盖三格盒适合放什么，以及摆进小桌面前先量哪几处。每项都附了可用事实和缺失资料，我们选择第三项继续。
 
-[![Grok Bot根据虚构收纳盒资料提出三个选题并列出缺失资料](https://img.yjfan.top/article-images/2026-12-01/xiaohongshu-skills-practice/grok-execution/01-topics-f963e00cadd6.webp)](https://img.yjfan.top/article-images/2026-12-01/xiaohongshu-skills-practice/grok-execution/01-topics-f963e00cadd6.webp)
+[![Grok Bot根据虚构收纳盒资料提出三个选题并列出缺失资料](https://cdn.pingcode.ai/site/gb/article-images/2026-12-01/xiaohongshu-skills-practice/grok-execution/01-topics-f963e00cadd6.webp)](https://cdn.pingcode.ai/site/gb/article-images/2026-12-01/xiaohongshu-skills-practice/grok-execution/01-topics-f963e00cadd6.webp)
 
 *图2：三个选题对应不同问题，没有把缺少的售价和体验补成事实。*
 
@@ -81,13 +81,13 @@ Grok Bot 可以根据你提供的材料整理提纲、起标题、改写草稿�
 
 Bot 返回了“小桌面摆收纳盒前，先量哪几处”和“24×16×10 厘米是外尺寸，别拿它当格内空间”两个标题。正文保留了三个分区、无盖和未知内尺寸，但把尺寸顺序解释成了长、宽、高，输入并没有明确这个对应关系。
 
-[![Grok Bot生成两个标题和收纳盒笔记草稿](https://img.yjfan.top/article-images/2026-12-01/xiaohongshu-skills-practice/grok-execution/02-draft-0abb99e6fd29.webp)](https://img.yjfan.top/article-images/2026-12-01/xiaohongshu-skills-practice/grok-execution/02-draft-0abb99e6fd29.webp)
+[![Grok Bot生成两个标题和收纳盒笔记草稿](https://cdn.pingcode.ai/site/gb/article-images/2026-12-01/xiaohongshu-skills-practice/grok-execution/02-draft-0abb99e6fd29.webp)](https://cdn.pingcode.ai/site/gb/article-images/2026-12-01/xiaohongshu-skills-practice/grok-execution/02-draft-0abb99e6fd29.webp)
 
 *图3：真实首稿保留了未知项，也出现了需要人工指出的参数解释问题。*
 
 我们进一步要求它按“原句、依据、问题、建议”检查三处问题，并给精简稿。实际返回的审核指出了参数方向、篇幅与重复解释三个问题。回复中的字数估算来自 Bot 自述，不能代替编辑自行计数。
 
-[![Grok Bot审核参数方向和重复表达并给出精简稿](https://img.yjfan.top/article-images/2026-12-01/xiaohongshu-skills-practice/grok-execution/03-review-446a00359e09.webp)](https://img.yjfan.top/article-images/2026-12-01/xiaohongshu-skills-practice/grok-execution/03-review-446a00359e09.webp)
+[![Grok Bot审核参数方向和重复表达并给出精简稿](https://cdn.pingcode.ai/site/gb/article-images/2026-12-01/xiaohongshu-skills-practice/grok-execution/03-review-446a00359e09.webp)](https://cdn.pingcode.ai/site/gb/article-images/2026-12-01/xiaohongshu-skills-practice/grok-execution/03-review-446a00359e09.webp)
 
 *图4：先指出依据不足的原句，再核对修改后的正文。*
 

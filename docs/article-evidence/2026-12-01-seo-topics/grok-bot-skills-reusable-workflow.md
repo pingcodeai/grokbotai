@@ -85,7 +85,7 @@ Skill 主要保存怎么做。项目进度、商品价格和活动状态会变�
 
 这次首次保存没有成功。Bot 报告以“仅本助手可见”的范围多次尝试后，都返回了 `Not saved: Error`，也明确说没有可打开的入口。我们能直接确认的是这段失败回复，具体调用次数和内部错误来自 Bot 的说明，不能据此判断服务端故障原因。
 
-[![Grok Bot明确报告私有Skill保存失败](https://img.yjfan.top/article-images/2026-12-01/xiaohongshu-skills-practice/grok-execution/04-save-failed-87c999b9dd2f.webp)](https://img.yjfan.top/article-images/2026-12-01/xiaohongshu-skills-practice/grok-execution/04-save-failed-87c999b9dd2f.webp)
+[![Grok Bot明确报告私有Skill保存失败](https://cdn.pingcode.ai/site/gb/article-images/2026-12-01/xiaohongshu-skills-practice/grok-execution/04-save-failed-87c999b9dd2f.webp)](https://cdn.pingcode.ai/site/gb/article-images/2026-12-01/xiaohongshu-skills-practice/grok-execution/04-save-failed-87c999b9dd2f.webp)
 
 *图1：先记录失败状态，没有因为发出保存请求就认定技能已创建。*
 
@@ -93,7 +93,7 @@ Skill 主要保存怎么做。项目进度、商品价格和活动状态会变�
 
 我们点击名称后打开详情，界面显示“私有技能”、名称、描述和指令。指令包含输入确认、选题、写稿、核对和交付五部分，要求不猜参数对应、外尺寸不当内尺寸、不发布，也没有写入收纳盒尺寸或旧答案。
 
-[![实际打开私有Skill详情核对名称描述和指令](https://img.yjfan.top/article-images/2026-12-01/xiaohongshu-skills-practice/grok-execution/05-skill-details-8da566d6966f.webp)](https://img.yjfan.top/article-images/2026-12-01/xiaohongshu-skills-practice/grok-execution/05-skill-details-8da566d6966f.webp)
+[![实际打开私有Skill详情核对名称描述和指令](https://cdn.pingcode.ai/site/gb/article-images/2026-12-01/xiaohongshu-skills-practice/grok-execution/05-skill-details-8da566d6966f.webp)](https://cdn.pingcode.ai/site/gb/article-images/2026-12-01/xiaohongshu-skills-practice/grok-execution/05-skill-details-8da566d6966f.webp)
 
 *图2：已经保存的技能详情；“发布”是界面上的操作入口，本次没有点击。*
 
@@ -125,7 +125,7 @@ Skill 主要保存怎么做。项目进度、商品价格和活动状态会变�
 
 Bot 报告按中文名加载没有匹配到，改用保存时返回的编号后加载成功。这是它对内部加载过程的说明；我们直接核对到的是前面打开的技能详情，以及这里的新稿件内容。
 
-[![Grok Bot用新桌面支架资料返回文案待确认项与核对结果](https://img.yjfan.top/article-images/2026-12-01/xiaohongshu-skills-practice/grok-execution/06-reuse-9a3e933613b9.webp)](https://img.yjfan.top/article-images/2026-12-01/xiaohongshu-skills-practice/grok-execution/06-reuse-9a3e933613b9.webp)
+[![Grok Bot用新桌面支架资料返回文案待确认项与核对结果](https://cdn.pingcode.ai/site/gb/article-images/2026-12-01/xiaohongshu-skills-practice/grok-execution/06-reuse-9a3e933613b9.webp)](https://cdn.pingcode.ai/site/gb/article-images/2026-12-01/xiaohongshu-skills-practice/grok-execution/06-reuse-9a3e933613b9.webp)
 
 *图3：换成新产品后使用18×12×8厘米，未沿用旧收纳盒参数。*
 
