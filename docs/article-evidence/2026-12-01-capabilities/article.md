@@ -48,7 +48,7 @@
 
 Bot 将初稿完成列为“已确定事项”，将图片压缩和英文版提议列为“待确认事项”，并保留了三条编号。
 
-[![Grok Bot将虚构会议记录整理为已确定和待确认事项](https://img.yjfan.top/article-images/2026-12-01/grok-bot-what-can-you-do/grok-execution/01-notes-2a4c02ef671c.webp)](https://img.yjfan.top/article-images/2026-12-01/grok-bot-what-can-you-do/grok-execution/01-notes-2a4c02ef671c.webp)
+[![Grok Bot将虚构会议记录整理为已确定和待确认事项](https://cdn.pingcode.ai/site/gb/article-images/2026-12-01/grok-bot-what-can-you-do/grok-execution/01-notes-2a4c02ef671c.webp)](https://cdn.pingcode.ai/site/gb/article-images/2026-12-01/grok-bot-what-can-you-do/grok-execution/01-notes-2a4c02ef671c.webp)
 
 *图1：根据三条输入区分已确定与待确认事项，未补写缺失的负责人。*
 
@@ -78,7 +78,7 @@ E：想看模板导入实例。
 
 Bot 将 A、C 合并为移动端标题问题，将 B、E 合并为模板导入内容需求，D 单独列为指令复制问题。对应条数是 2、2、1，能够和五条记录对上。
 
-[![Grok Bot将五条访客反馈归为三类并标注记录编号](https://img.yjfan.top/article-images/2026-12-01/grok-bot-what-can-you-do/grok-execution/02-feedback-98fd6191e24f.webp)](https://img.yjfan.top/article-images/2026-12-01/grok-bot-what-can-you-do/grok-execution/02-feedback-98fd6191e24f.webp)
+[![Grok Bot将五条访客反馈归为三类并标注记录编号](https://cdn.pingcode.ai/site/gb/article-images/2026-12-01/grok-bot-what-can-you-do/grok-execution/02-feedback-98fd6191e24f.webp)](https://cdn.pingcode.ai/site/gb/article-images/2026-12-01/grok-bot-what-can-you-do/grok-execution/02-feedback-98fd6191e24f.webp)
 
 *图2：五条反馈整理成三类，表格保留了记录编号和对应数量。*
 
@@ -108,7 +108,7 @@ Bot 返回的修改稿是：
 
 > 本教程面向新手，介绍模板导入步骤，配有操作截图，文中还提供可复制的任务指令。
 
-[![Grok Bot修改页面介绍，保留具体事实并解释修改理由](https://img.yjfan.top/article-images/2026-12-01/grok-bot-what-can-you-do/grok-execution/03-copy-13c09ce7cfe7.webp)](https://img.yjfan.top/article-images/2026-12-01/grok-bot-what-can-you-do/grok-execution/03-copy-13c09ce7cfe7.webp)
+[![Grok Bot修改页面介绍，保留具体事实并解释修改理由](https://cdn.pingcode.ai/site/gb/article-images/2026-12-01/grok-bot-what-can-you-do/grok-execution/03-copy-13c09ce7cfe7.webp)](https://cdn.pingcode.ai/site/gb/article-images/2026-12-01/grok-bot-what-can-you-do/grok-execution/03-copy-13c09ce7cfe7.webp)
 
 *图3：删去空泛宣传，保留导入步骤、截图和可复制指令三项具体内容。*
 

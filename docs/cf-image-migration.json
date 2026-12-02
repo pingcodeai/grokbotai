@@ -3,371 +3,371 @@
   "assets": [
     {
       "source": "docs/article-evidence/2026-11-24-grok-bot-skill/task-pending.webp",
-      "url": "https://img.yjfan.top/site-assets/migrated/docs/article-evidence/2026-11-24-grok-bot-skill/task-pending-84099076665b.webp",
+      "url": "https://cdn.pingcode.ai/site/gb/site-assets/migrated/docs/article-evidence/2026-11-24-grok-bot-skill/task-pending-84099076665b.webp",
       "sha256": "84099076665b87f943d29bbbdea38fb6bfbfe5e27449dfa986ebde5690b73b32",
       "bytes": 69334,
       "contentType": "image/webp"
     },
     {
       "source": "docs/article-evidence/2026-11-24-grok-bot-skill/market-failed.webp",
-      "url": "https://img.yjfan.top/site-assets/migrated/docs/article-evidence/2026-11-24-grok-bot-skill/market-failed-cc4df5a9cd50.webp",
+      "url": "https://cdn.pingcode.ai/site/gb/site-assets/migrated/docs/article-evidence/2026-11-24-grok-bot-skill/market-failed-cc4df5a9cd50.webp",
       "sha256": "cc4df5a9cd50cc09947b095b311e83a9428d47c7f36df213bfcda952c9e96712",
       "bytes": 4122,
       "contentType": "image/webp"
     },
     {
       "source": "public/favicon.ico",
-      "url": "https://img.yjfan.top/site-assets/migrated/public/favicon-afcff3356ed6.ico",
+      "url": "https://cdn.pingcode.ai/site/gb/site-assets/migrated/public/favicon-afcff3356ed6.ico",
       "sha256": "afcff3356ed638d2ceabb47839d0d010a61c84b42a7aacb4f3492d6f1b134444",
       "bytes": 6640,
       "contentType": "image/x-icon"
     },
     {
       "source": "public/apple-touch-icon.png",
-      "url": "https://img.yjfan.top/site-assets/migrated/public/apple-touch-icon-773ae7f72959.png",
+      "url": "https://cdn.pingcode.ai/site/gb/site-assets/migrated/public/apple-touch-icon-773ae7f72959.png",
       "sha256": "773ae7f7295972e6a77a62b7ce2ab23a194eeacca1961be70fa2c0e41d13e1f2",
       "bytes": 10007,
       "contentType": "image/png"
     },
     {
       "source": "public/grok-bot-icon.svg",
-      "url": "https://img.yjfan.top/site-assets/migrated/public/grok-bot-icon-7835d84c0a99.svg",
+      "url": "https://cdn.pingcode.ai/site/gb/site-assets/migrated/public/grok-bot-icon-7835d84c0a99.svg",
       "sha256": "7835d84c0a9997a19bb5ee921f779b2c6c72c68261b2dd0b980e9716ffa63cfe",
       "bytes": 509,
       "contentType": "image/svg+xml"
     },
     {
       "source": "public/grok-bot-brand.svg",
-      "url": "https://img.yjfan.top/site-assets/migrated/public/grok-bot-brand-7835d84c0a99.svg",
+      "url": "https://cdn.pingcode.ai/site/gb/site-assets/migrated/public/grok-bot-brand-7835d84c0a99.svg",
       "sha256": "7835d84c0a9997a19bb5ee921f779b2c6c72c68261b2dd0b980e9716ffa63cfe",
       "bytes": 509,
       "contentType": "image/svg+xml"
     },
     {
       "source": "public/images/grok-bot-chat-bot-task-skill-routine-cover.webp",
-      "url": "https://img.yjfan.top/site-assets/migrated/public/images/grok-bot-chat-bot-task-skill-routine-cover-a13580849ff0.webp",
+      "url": "https://cdn.pingcode.ai/site/gb/site-assets/migrated/public/images/grok-bot-chat-bot-task-skill-routine-cover-a13580849ff0.webp",
       "sha256": "a13580849ff0aa07ee49a23addfa813f321211371ba09b944c02f32a30477300",
       "bytes": 45032,
       "contentType": "image/webp"
     },
     {
       "source": "public/images/grok-bot-public-account-qr.webp",
-      "url": "https://img.yjfan.top/site-assets/migrated/public/images/grok-bot-public-account-qr-090197312f33.webp",
+      "url": "https://cdn.pingcode.ai/site/gb/site-assets/migrated/public/images/grok-bot-public-account-qr-090197312f33.webp",
       "sha256": "090197312f33c6b5686a753688053110172df091e917132e4ef1799c96286893",
       "bytes": 15410,
       "contentType": "image/webp"
     },
     {
       "source": "public/images/grok-bot-backup-restore-guide-cover.webp",
-      "url": "https://img.yjfan.top/site-assets/migrated/public/images/grok-bot-backup-restore-guide-cover-f2c7f6cd9805.webp",
+      "url": "https://cdn.pingcode.ai/site/gb/site-assets/migrated/public/images/grok-bot-backup-restore-guide-cover-f2c7f6cd9805.webp",
       "sha256": "f2c7f6cd9805e28ac418b24f5b4cef9d94fa085d81117754a8f5827e346e8acb",
       "bytes": 37674,
       "contentType": "image/webp"
     },
     {
       "source": "public/images/grok-bot-xiaohongshu-content-automation-workflow-cover.webp",
-      "url": "https://img.yjfan.top/site-assets/migrated/public/images/grok-bot-xiaohongshu-content-automation-workflow-cover-c636a8fa9fe4.webp",
+      "url": "https://cdn.pingcode.ai/site/gb/site-assets/migrated/public/images/grok-bot-xiaohongshu-content-automation-workflow-cover-c636a8fa9fe4.webp",
       "sha256": "c636a8fa9fe437cfc6fc46b6fa3299e93b047a39b7ecd25040e34ff478bd1e76",
       "bytes": 45504,
       "contentType": "image/webp"
     },
     {
       "source": "public/images/grok-bot-video-account-qr.webp",
-      "url": "https://img.yjfan.top/site-assets/migrated/public/images/grok-bot-video-account-qr-e819b8042d97.webp",
+      "url": "https://cdn.pingcode.ai/site/gb/site-assets/migrated/public/images/grok-bot-video-account-qr-e819b8042d97.webp",
       "sha256": "e819b8042d9745bd69d7fd387425db24806f15997ae280aaaafbeebf953e61dc",
       "bytes": 93328,
       "contentType": "image/webp"
     },
     {
       "source": "public/images/grok-bot-x-plugin-private-data-troubleshooting-cover.webp",
-      "url": "https://img.yjfan.top/site-assets/migrated/public/images/grok-bot-x-plugin-private-data-troubleshooting-cover-8722488340de.webp",
+      "url": "https://cdn.pingcode.ai/site/gb/site-assets/migrated/public/images/grok-bot-x-plugin-private-data-troubleshooting-cover-8722488340de.webp",
       "sha256": "8722488340de7ce7701cf8459545a703bfcd0dea11c2acb2fae21632bfc65272",
       "bytes": 40152,
       "contentType": "image/webp"
     },
     {
       "source": "public/images/grok-bot-1-2-3-permissions-routine-reconnect-cover.webp",
-      "url": "https://img.yjfan.top/site-assets/migrated/public/images/grok-bot-1-2-3-permissions-routine-reconnect-cover-13a354bfd9fe.webp",
+      "url": "https://cdn.pingcode.ai/site/gb/site-assets/migrated/public/images/grok-bot-1-2-3-permissions-routine-reconnect-cover-13a354bfd9fe.webp",
       "sha256": "13a354bfd9fe3a75ad55b08ad04e43690d71982a2b10dcc149e65176947edd26",
       "bytes": 39304,
       "contentType": "image/webp"
     },
     {
       "source": "public/images/grok-bot-v1-0-1-meetings-update-cover.webp",
-      "url": "https://img.yjfan.top/site-assets/migrated/public/images/grok-bot-v1-0-1-meetings-update-cover-4a4e8db9676d.webp",
+      "url": "https://cdn.pingcode.ai/site/gb/site-assets/migrated/public/images/grok-bot-v1-0-1-meetings-update-cover-4a4e8db9676d.webp",
       "sha256": "4a4e8db9676d53bccd66a330e1fc8b531e79b59a013113e2d8cb0575236c03af",
       "bytes": 39284,
       "contentType": "image/webp"
     },
     {
       "source": "public/images/grok-bot-usage-troubleshooting-cover.webp",
-      "url": "https://img.yjfan.top/site-assets/migrated/public/images/grok-bot-usage-troubleshooting-cover-8ac843bbad89.webp",
+      "url": "https://cdn.pingcode.ai/site/gb/site-assets/migrated/public/images/grok-bot-usage-troubleshooting-cover-8ac843bbad89.webp",
       "sha256": "8ac843bbad893b5bad45c0f3016478de4d5df83c2c37798ee8785324c0f7dc6d",
       "bytes": 37280,
       "contentType": "image/webp"
     },
     {
       "source": "public/images/grok-bot-skill-connection-troubleshooting-cover.webp",
-      "url": "https://img.yjfan.top/site-assets/migrated/public/images/grok-bot-skill-connection-troubleshooting-cover-d37cc165819a.webp",
+      "url": "https://cdn.pingcode.ai/site/gb/site-assets/migrated/public/images/grok-bot-skill-connection-troubleshooting-cover-d37cc165819a.webp",
       "sha256": "d37cc165819ac08f6621c95e9abeaeadd3c9d285ef5a8294efb56a0c17c89dff",
       "bytes": 37814,
       "contentType": "image/webp"
     },
     {
       "source": "public/images/grok-heavy-ready-account-cover.webp",
-      "url": "https://img.yjfan.top/site-assets/migrated/public/images/grok-heavy-ready-account-cover-646a7981d787.webp",
+      "url": "https://cdn.pingcode.ai/site/gb/site-assets/migrated/public/images/grok-heavy-ready-account-cover-646a7981d787.webp",
       "sha256": "646a7981d7874f4b83843c9fc2bdab91edaa08354e09c5257bb4e4d6fcac8b63",
       "bytes": 36866,
       "contentType": "image/webp"
     },
     {
       "source": "public/images/grok-bot-daily-work-brief-cover.webp",
-      "url": "https://img.yjfan.top/site-assets/migrated/public/images/grok-bot-daily-work-brief-cover-92991a05e87c.webp",
+      "url": "https://cdn.pingcode.ai/site/gb/site-assets/migrated/public/images/grok-bot-daily-work-brief-cover-92991a05e87c.webp",
       "sha256": "92991a05e87c55f8518092b6b786b0ec332f1de1cc28baea3a625185f51137e9",
       "bytes": 41524,
       "contentType": "image/webp"
     },
     {
       "source": "public/images/grok-bot-website-check-bug-report-cover.webp",
-      "url": "https://img.yjfan.top/site-assets/migrated/public/images/grok-bot-website-check-bug-report-cover-634142c69f96.webp",
+      "url": "https://cdn.pingcode.ai/site/gb/site-assets/migrated/public/images/grok-bot-website-check-bug-report-cover-634142c69f96.webp",
       "sha256": "634142c69f965ed819d2dfa66907309a47dd77058bf774e5d1161f20ea56c8dd",
       "bytes": 39342,
       "contentType": "image/webp"
     },
     {
       "source": "public/images/grok-bot-workflow.jpg",
-      "url": "https://img.yjfan.top/site-assets/migrated/public/images/grok-bot-workflow-7feeae3d5c55.jpg",
+      "url": "https://cdn.pingcode.ai/site/gb/site-assets/migrated/public/images/grok-bot-workflow-7feeae3d5c55.jpg",
       "sha256": "7feeae3d5c550afc5fbda9c02d07f1eff3132c10bb76a6495443456158188e2c",
       "bytes": 214889,
       "contentType": "image/jpeg"
     },
     {
       "source": "public/images/grok-bot-gmail-guide-cover.webp",
-      "url": "https://img.yjfan.top/site-assets/migrated/public/images/grok-bot-gmail-guide-cover-1500553dcb88.webp",
+      "url": "https://cdn.pingcode.ai/site/gb/site-assets/migrated/public/images/grok-bot-gmail-guide-cover-1500553dcb88.webp",
       "sha256": "1500553dcb887fc97b0f5ae46f07cd315a4958e8dfb31a847f864ec751033051",
       "bytes": 27902,
       "contentType": "image/webp"
     },
     {
       "source": "public/images/article-covers/grok-bot-meetings-teams.webp",
-      "url": "https://img.yjfan.top/site-assets/migrated/public/images/article-covers/grok-bot-meetings-teams-4918a8d973ed.webp",
+      "url": "https://cdn.pingcode.ai/site/gb/site-assets/migrated/public/images/article-covers/grok-bot-meetings-teams-4918a8d973ed.webp",
       "sha256": "4918a8d973edcd34e92d7bba2e5be434257f0bfa59145b60360ae607860bf1d4",
       "bytes": 90254,
       "contentType": "image/webp"
     },
     {
       "source": "public/images/article-covers/grok-bot-backup-restore-guide.webp",
-      "url": "https://img.yjfan.top/site-assets/migrated/public/images/article-covers/grok-bot-backup-restore-guide-1d4ee4d1ef78.webp",
+      "url": "https://cdn.pingcode.ai/site/gb/site-assets/migrated/public/images/article-covers/grok-bot-backup-restore-guide-1d4ee4d1ef78.webp",
       "sha256": "1d4ee4d1ef7867df18db9a195b7c3b9c0b4905067ab3d91402fd0506cada617d",
       "bytes": 136862,
       "contentType": "image/webp"
     },
     {
       "source": "public/images/article-covers/grok-bot-1-2-3-permissions-routine-reconnect.webp",
-      "url": "https://img.yjfan.top/site-assets/migrated/public/images/article-covers/grok-bot-1-2-3-permissions-routine-reconnect-3e1df8ca922b.webp",
+      "url": "https://cdn.pingcode.ai/site/gb/site-assets/migrated/public/images/article-covers/grok-bot-1-2-3-permissions-routine-reconnect-3e1df8ca922b.webp",
       "sha256": "3e1df8ca922b0a0fa5f53600756514c1bbe92a1df6d5edb2b4a70b0085f8836a",
       "bytes": 127348,
       "contentType": "image/webp"
     },
     {
       "source": "public/images/article-covers/grok-bot-xiaohongshu-content-automation-workflow.webp",
-      "url": "https://img.yjfan.top/site-assets/migrated/public/images/article-covers/grok-bot-xiaohongshu-content-automation-workflow-737ce177024e.webp",
+      "url": "https://cdn.pingcode.ai/site/gb/site-assets/migrated/public/images/article-covers/grok-bot-xiaohongshu-content-automation-workflow-737ce177024e.webp",
       "sha256": "737ce177024e1f9c378ae202d6c62a0c91d85ee1a7253bf3c9a196170c9617d5",
       "bytes": 100508,
       "contentType": "image/webp"
     },
     {
       "source": "public/images/article-covers/grok-bot-1-3-0-slack-handoff.webp",
-      "url": "https://img.yjfan.top/site-assets/migrated/public/images/article-covers/grok-bot-1-3-0-slack-handoff-ea281b8d942c.webp",
+      "url": "https://cdn.pingcode.ai/site/gb/site-assets/migrated/public/images/article-covers/grok-bot-1-3-0-slack-handoff-ea281b8d942c.webp",
       "sha256": "ea281b8d942ccbe63cc34c258855ff90197f7c793f25ae4a1dda6c9209bd45d4",
       "bytes": 80264,
       "contentType": "image/webp"
     },
     {
       "source": "public/images/article-covers/grok-bot-x-plugin-private-data-troubleshooting.webp",
-      "url": "https://img.yjfan.top/site-assets/migrated/public/images/article-covers/grok-bot-x-plugin-private-data-troubleshooting-c3dde148acfe.webp",
+      "url": "https://cdn.pingcode.ai/site/gb/site-assets/migrated/public/images/article-covers/grok-bot-x-plugin-private-data-troubleshooting-c3dde148acfe.webp",
       "sha256": "c3dde148acfe3c3236eef4be5c1ae85f8ddfb3bc4958d88ef547f892284062a9",
       "bytes": 197066,
       "contentType": "image/webp"
     },
     {
       "source": "public/images/article-covers/grok-bot-daily-work-brief.webp",
-      "url": "https://img.yjfan.top/site-assets/migrated/public/images/article-covers/grok-bot-daily-work-brief-ea09450c2b69.webp",
+      "url": "https://cdn.pingcode.ai/site/gb/site-assets/migrated/public/images/article-covers/grok-bot-daily-work-brief-ea09450c2b69.webp",
       "sha256": "ea09450c2b694a74dda0832169fd21bf7d8096d3678fa7bdfe596dbb5dbf543c",
       "bytes": 97236,
       "contentType": "image/webp"
     },
     {
       "source": "public/images/article-covers/grok-bot-beginner-guide.webp",
-      "url": "https://img.yjfan.top/site-assets/migrated/public/images/article-covers/grok-bot-beginner-guide-80cfa2a43ecb.webp",
+      "url": "https://cdn.pingcode.ai/site/gb/site-assets/migrated/public/images/article-covers/grok-bot-beginner-guide-80cfa2a43ecb.webp",
       "sha256": "80cfa2a43ecbf14376b846d7a4a752f5f158de32bb75a30cbd49fa7a8f1c3404",
       "bytes": 129590,
       "contentType": "image/webp"
     },
     {
       "source": "public/images/article-covers/grok-bot-usage-troubleshooting.webp",
-      "url": "https://img.yjfan.top/site-assets/migrated/public/images/article-covers/grok-bot-usage-troubleshooting-ecade511a208.webp",
+      "url": "https://cdn.pingcode.ai/site/gb/site-assets/migrated/public/images/article-covers/grok-bot-usage-troubleshooting-ecade511a208.webp",
       "sha256": "ecade511a2082f7be8fccde1514fed9178006fca210b73d3d56020964d1c66fe",
       "bytes": 100440,
       "contentType": "image/webp"
     },
     {
       "source": "public/images/article-covers/grok-heavy-ready-account-benefits-risks.webp",
-      "url": "https://img.yjfan.top/site-assets/migrated/public/images/article-covers/grok-heavy-ready-account-benefits-risks-5db3836fbd0c.webp",
+      "url": "https://cdn.pingcode.ai/site/gb/site-assets/migrated/public/images/article-covers/grok-heavy-ready-account-benefits-risks-5db3836fbd0c.webp",
       "sha256": "5db3836fbd0c09bbf743003d50bc71fe36a34c1ac943d4e5ee526407489cb9a3",
       "bytes": 145200,
       "contentType": "image/webp"
     },
     {
       "source": "public/images/article-covers/grok-bot-template-import-guide.png",
-      "url": "https://img.yjfan.top/site-assets/migrated/public/images/article-covers/grok-bot-template-import-guide-5ff27aae1dd8.png",
+      "url": "https://cdn.pingcode.ai/site/gb/site-assets/migrated/public/images/article-covers/grok-bot-template-import-guide-5ff27aae1dd8.png",
       "sha256": "5ff27aae1dd8241a9333ff854cbc9124aa8c1c2c2d77711e7ebc7e8931d9ff24",
       "bytes": 1463066,
       "contentType": "image/png"
     },
     {
       "source": "public/images/article-covers/grok-bot-gmail-guide.webp",
-      "url": "https://img.yjfan.top/site-assets/migrated/public/images/article-covers/grok-bot-gmail-guide-357345ce7d5a.webp",
+      "url": "https://cdn.pingcode.ai/site/gb/site-assets/migrated/public/images/article-covers/grok-bot-gmail-guide-357345ce7d5a.webp",
       "sha256": "357345ce7d5a8763fa3d8b11421c23f1b967245351f5dc878604267c03103d9b",
       "bytes": 77656,
       "contentType": "image/webp"
     },
     {
       "source": "public/images/article-covers/grok-bot-spreadsheet-analysis.webp",
-      "url": "https://img.yjfan.top/site-assets/migrated/public/images/article-covers/grok-bot-spreadsheet-analysis-18f2719fa202.webp",
+      "url": "https://cdn.pingcode.ai/site/gb/site-assets/migrated/public/images/article-covers/grok-bot-spreadsheet-analysis-18f2719fa202.webp",
       "sha256": "18f2719fa20201df94759b26a68d3d0825b5c63f3e2f93f82abd9da7449190dc",
       "bytes": 198788,
       "contentType": "image/webp"
     },
     {
       "source": "public/images/article-covers/grok-bot-chat-bot-task-skill-routine.webp",
-      "url": "https://img.yjfan.top/site-assets/migrated/public/images/article-covers/grok-bot-chat-bot-task-skill-routine-fe3662bf157f.webp",
+      "url": "https://cdn.pingcode.ai/site/gb/site-assets/migrated/public/images/article-covers/grok-bot-chat-bot-task-skill-routine-fe3662bf157f.webp",
       "sha256": "fe3662bf157f16592d7712e516fcd11d5e443eea058cf93eef613b62da0b5ece",
       "bytes": 68226,
       "contentType": "image/webp"
     },
     {
       "source": "public/images/article-covers/grok-bot-skill-not-found-connection-troubleshooting.webp",
-      "url": "https://img.yjfan.top/site-assets/migrated/public/images/article-covers/grok-bot-skill-not-found-connection-troubleshooting-7aed92ce3a5e.webp",
+      "url": "https://cdn.pingcode.ai/site/gb/site-assets/migrated/public/images/article-covers/grok-bot-skill-not-found-connection-troubleshooting-7aed92ce3a5e.webp",
       "sha256": "7aed92ce3a5e7b38adf22af96a6db47913abdf307e8b17e46874e8906dffe374",
       "bytes": 60964,
       "contentType": "image/webp"
     },
     {
       "source": "public/images/article-covers/grok-bot-memory-skill-work-files.webp",
-      "url": "https://img.yjfan.top/site-assets/migrated/public/images/article-covers/grok-bot-memory-skill-work-files-66a75f65af85.webp",
+      "url": "https://cdn.pingcode.ai/site/gb/site-assets/migrated/public/images/article-covers/grok-bot-memory-skill-work-files-66a75f65af85.webp",
       "sha256": "66a75f65af8573a93fdd3efc49931c995b6791418633eb55005e99590fabbbcc",
       "bytes": 114350,
       "contentType": "image/webp"
     },
     {
       "source": "public/images/article-covers/grok-bot-website-check-bug-report.webp",
-      "url": "https://img.yjfan.top/site-assets/migrated/public/images/article-covers/grok-bot-website-check-bug-report-566f5a8d2cb5.webp",
+      "url": "https://cdn.pingcode.ai/site/gb/site-assets/migrated/public/images/article-covers/grok-bot-website-check-bug-report-566f5a8d2cb5.webp",
       "sha256": "566f5a8d2cb515ae8bdaf2de5dea7814404835d7900fb59ffd95bbe8eff55c7a",
       "bytes": 70984,
       "contentType": "image/webp"
     },
     {
       "source": "public/images/grok-bot-backup-restore-guide/01-routine-computer.webp",
-      "url": "https://img.yjfan.top/site-assets/migrated/public/images/grok-bot-backup-restore-guide/01-routine-computer-c3a765e33684.webp",
+      "url": "https://cdn.pingcode.ai/site/gb/site-assets/migrated/public/images/grok-bot-backup-restore-guide/01-routine-computer-c3a765e33684.webp",
       "sha256": "c3a765e3368470b7624af5214314966037c43960af916b0e46c7b5e57a332d10",
       "bytes": 8178,
       "contentType": "image/webp"
     },
     {
       "source": "public/images/grok-bot-backup-restore-guide/02-directory-example.webp",
-      "url": "https://img.yjfan.top/site-assets/migrated/public/images/grok-bot-backup-restore-guide/02-directory-example-91a89888a34d.webp",
+      "url": "https://cdn.pingcode.ai/site/gb/site-assets/migrated/public/images/grok-bot-backup-restore-guide/02-directory-example-91a89888a34d.webp",
       "sha256": "91a89888a34dacbe19b1b46a3279fd329a148368d9791ef86cd7ed80169aeff0",
       "bytes": 11500,
       "contentType": "image/webp"
     },
     {
       "source": "public/images/grok-bot-website-check-bug-report/pingcode/02-filter.webp",
-      "url": "https://img.yjfan.top/site-assets/migrated/public/images/grok-bot-website-check-bug-report/pingcode/02-filter-218279c051d1.webp",
+      "url": "https://cdn.pingcode.ai/site/gb/site-assets/migrated/public/images/grok-bot-website-check-bug-report/pingcode/02-filter-218279c051d1.webp",
       "sha256": "218279c051d1db045e80e678125c7b46ab8710d42fb17e4795949826967236e1",
       "bytes": 96854,
       "contentType": "image/webp"
     },
     {
       "source": "public/images/grok-bot-website-check-bug-report/pingcode/01-list.webp",
-      "url": "https://img.yjfan.top/site-assets/migrated/public/images/grok-bot-website-check-bug-report/pingcode/01-list-d7a69339b7b6.webp",
+      "url": "https://cdn.pingcode.ai/site/gb/site-assets/migrated/public/images/grok-bot-website-check-bug-report/pingcode/01-list-d7a69339b7b6.webp",
       "sha256": "d7a69339b7b63b4b22a6c5afcfc498b8ec15b1b7398acbb6cb1d3bde15fafd00",
       "bytes": 119462,
       "contentType": "image/webp"
     },
     {
       "source": "public/images/grok-bot-website-check-bug-report/pingcode/04-mobile.webp",
-      "url": "https://img.yjfan.top/site-assets/migrated/public/images/grok-bot-website-check-bug-report/pingcode/04-mobile-85e3bcfc328f.webp",
+      "url": "https://cdn.pingcode.ai/site/gb/site-assets/migrated/public/images/grok-bot-website-check-bug-report/pingcode/04-mobile-85e3bcfc328f.webp",
       "sha256": "85e3bcfc328f893b0d77f033702b4d24b64446ff9dc0649192a8357d7b3f4bbb",
       "bytes": 36284,
       "contentType": "image/webp"
     },
     {
       "source": "public/images/grok-bot-website-check-bug-report/pingcode/03-detail.webp",
-      "url": "https://img.yjfan.top/site-assets/migrated/public/images/grok-bot-website-check-bug-report/pingcode/03-detail-c1ce29c5a956.webp",
+      "url": "https://cdn.pingcode.ai/site/gb/site-assets/migrated/public/images/grok-bot-website-check-bug-report/pingcode/03-detail-c1ce29c5a956.webp",
       "sha256": "c1ce29c5a956c90b52eb8e924431b2461f24853616e01979ba8977458300b986",
       "bytes": 93026,
       "contentType": "image/webp"
     },
     {
       "source": "public/images/grok-bot-website-check-bug-report/pingcode/05-outline.webp",
-      "url": "https://img.yjfan.top/site-assets/migrated/public/images/grok-bot-website-check-bug-report/pingcode/05-outline-e31e50018730.webp",
+      "url": "https://cdn.pingcode.ai/site/gb/site-assets/migrated/public/images/grok-bot-website-check-bug-report/pingcode/05-outline-e31e50018730.webp",
       "sha256": "e31e50018730967d32a642cddaeda2a1ef3a50c8faaba46ac591da2b61964ee6",
       "bytes": 102682,
       "contentType": "image/webp"
     },
     {
       "source": "public/images/grok-bot-website-check-bug-report/grok-execution/grok-02.webp",
-      "url": "https://img.yjfan.top/site-assets/migrated/public/images/grok-bot-website-check-bug-report/grok-execution/grok-02-528713cc1bac.webp",
+      "url": "https://cdn.pingcode.ai/site/gb/site-assets/migrated/public/images/grok-bot-website-check-bug-report/grok-execution/grok-02-528713cc1bac.webp",
       "sha256": "528713cc1bac73c89e387971da7980504c6494897debfdd761914daba05a2aff",
       "bytes": 47272,
       "contentType": "image/webp"
     },
     {
       "source": "public/images/grok-bot-website-check-bug-report/grok-execution/grok-05.webp",
-      "url": "https://img.yjfan.top/site-assets/migrated/public/images/grok-bot-website-check-bug-report/grok-execution/grok-05-b6cc0c42442d.webp",
+      "url": "https://cdn.pingcode.ai/site/gb/site-assets/migrated/public/images/grok-bot-website-check-bug-report/grok-execution/grok-05-b6cc0c42442d.webp",
       "sha256": "b6cc0c42442d909b9505740b8252bcf18a8d0c5ee46d0d560df5d597203ff25f",
       "bytes": 43666,
       "contentType": "image/webp"
     },
     {
       "source": "public/images/grok-bot-website-check-bug-report/grok-execution/grok-04.webp",
-      "url": "https://img.yjfan.top/site-assets/migrated/public/images/grok-bot-website-check-bug-report/grok-execution/grok-04-111ee777d5da.webp",
+      "url": "https://cdn.pingcode.ai/site/gb/site-assets/migrated/public/images/grok-bot-website-check-bug-report/grok-execution/grok-04-111ee777d5da.webp",
       "sha256": "111ee777d5daef9470cfee46286ef7a89a485083374b611e0117c62517b714f7",
       "bytes": 45094,
       "contentType": "image/webp"
     },
     {
       "source": "public/images/grok-bot-website-check-bug-report/grok-execution/grok-delivery.webp",
-      "url": "https://img.yjfan.top/site-assets/migrated/public/images/grok-bot-website-check-bug-report/grok-execution/grok-delivery-ef68c306c532.webp",
+      "url": "https://cdn.pingcode.ai/site/gb/site-assets/migrated/public/images/grok-bot-website-check-bug-report/grok-execution/grok-delivery-ef68c306c532.webp",
       "sha256": "ef68c306c532469dff8c2f1082dda68613fe3c955137b4cc580d58c197dcd514",
       "bytes": 96786,
       "contentType": "image/webp"
     },
     {
       "source": "public/images/grok-bot-website-check-bug-report/grok-execution/grok-07.webp",
-      "url": "https://img.yjfan.top/site-assets/migrated/public/images/grok-bot-website-check-bug-report/grok-execution/grok-07-bf213285ad33.webp",
+      "url": "https://cdn.pingcode.ai/site/gb/site-assets/migrated/public/images/grok-bot-website-check-bug-report/grok-execution/grok-07-bf213285ad33.webp",
       "sha256": "bf213285ad339656f6c521abedecaede2ff6a24c7f2f85b7a608f2a449f928fb",
       "bytes": 34054,
       "contentType": "image/webp"
     },
     {
       "source": "public/images/grok-bot-website-check-bug-report/grok-execution/grok-06.webp",
-      "url": "https://img.yjfan.top/site-assets/migrated/public/images/grok-bot-website-check-bug-report/grok-execution/grok-06-ce80b2914194.webp",
+      "url": "https://cdn.pingcode.ai/site/gb/site-assets/migrated/public/images/grok-bot-website-check-bug-report/grok-execution/grok-06-ce80b2914194.webp",
       "sha256": "ce80b29141945f9761eace2c9551116d9454d0332520179f83079976a92f0a31",
       "bytes": 37132,
       "contentType": "image/webp"
     },
     {
       "source": "public/images/grok-bot-website-check-bug-report/grok-execution/grok-task.webp",
-      "url": "https://img.yjfan.top/site-assets/migrated/public/images/grok-bot-website-check-bug-report/grok-execution/grok-task-1ac3dd9242b6.webp",
+      "url": "https://cdn.pingcode.ai/site/gb/site-assets/migrated/public/images/grok-bot-website-check-bug-report/grok-execution/grok-task-1ac3dd9242b6.webp",
       "sha256": "1ac3dd9242b6c36d34302b030b536bb9bdbac8aa5b8b62d88357eb1e041c3ef6",
       "bytes": 116814,
       "contentType": "image/webp"
     },
     {
       "source": "src/assets/logo.svg",
-      "url": "https://img.yjfan.top/site-assets/migrated/src/assets/logo-277e0e97813f.svg",
+      "url": "https://cdn.pingcode.ai/site/gb/site-assets/migrated/src/assets/logo-277e0e97813f.svg",
       "sha256": "277e0e97813ffd3af7f70f14474967a1f535de3033efaeb3e746e9ece04f8cc9",
       "bytes": 276,
       "contentType": "image/svg+xml"

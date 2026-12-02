@@ -48,7 +48,7 @@
 
 Grok Bot 返回了整理结果。它把FAQ初稿放在“已完成”，把校对放在“进行中”，并合并了重复的校对记录。产品封面的负责人、交付要求，以及初稿缺失的链接，都保留在待确认信息中。
 
-![Grok Bot首次返回的工作简报，保留缺失信息并合并重复记录](https://img.yjfan.top/article-images/2026-11-26/grok-bot-daily-work-brief/grok-execution/01-result-03247840bf67.webp)
+![Grok Bot首次返回的工作简报，保留缺失信息并合并重复记录](https://cdn.pingcode.ai/site/gb/article-images/2026-11-26/grok-bot-daily-work-brief/grok-execution/01-result-03247840bf67.webp)
 
 *图1：真实单次任务结果，输入为虚构教学材料，截图已裁去私人侧栏。*
 
@@ -84,7 +84,7 @@ Grok Bot 返回了整理结果。它把FAQ初稿放在“已完成”，把校�
 
 Grok Bot 返回创建结果，对话里也出现“已创建 例行任务”的记录。回复包含任务名称、运行计划和启用状态。
 
-![Grok Bot返回例行任务创建结果和当前状态](https://img.yjfan.top/article-images/2026-11-26/grok-bot-daily-work-brief/grok-execution/02-created-56729e7fc1f5.webp)
+![Grok Bot返回例行任务创建结果和当前状态](https://cdn.pingcode.ai/site/gb/article-images/2026-11-26/grok-bot-daily-work-brief/grok-execution/02-created-56729e7fc1f5.webp)
 
 *图2：真实的例行任务创建回复。创建成功不等于自动执行已经验证。*
 
@@ -96,7 +96,7 @@ Grok Bot 返回创建结果，对话里也出现“已创建 例行任务”的�
 
 本次界面的右键菜单只有“暂停”“编辑”“删除”，没有 Test 按钮。点击任务名称也没有展开可检查完整指令的详情页。因此，输入范围与规则依据创建指令和 Bot 的返回说明记录，未取得独立的完整配置页面来逐项复核。
 
-![每日工作简报在任务列表中显示已开启，右键菜单没有Test](https://img.yjfan.top/article-images/2026-11-26/grok-bot-daily-work-brief/grok-execution/03-menu-7edd7eafd3d3.webp)
+![每日工作简报在任务列表中显示已开启，右键菜单没有Test](https://cdn.pingcode.ai/site/gb/article-images/2026-11-26/grok-bot-daily-work-brief/grok-execution/03-menu-7edd7eafd3d3.webp)
 
 *图3：实际客户端界面，右侧显示已创建的任务，菜单仅提供暂停、编辑和删除。*
 
@@ -120,7 +120,7 @@ Grok Bot 返回创建结果，对话里也出现“已创建 例行任务”的�
 
 Bot 返回说明，它没有立即触发已有 Routine 的工具，所以本次是在对话中按相同规则执行。它交付了新简报，并明确标注“即时试跑，非定时触发”。
 
-![Grok Bot用第二份材料即时试跑，明确说明不是定时触发](https://img.yjfan.top/article-images/2026-11-26/grok-bot-daily-work-brief/grok-execution/04-trial-c52d14df3b76.webp)
+![Grok Bot用第二份材料即时试跑，明确说明不是定时触发](https://cdn.pingcode.ai/site/gb/article-images/2026-11-26/grok-bot-daily-work-brief/grok-execution/04-trial-c52d14df3b76.webp)
 
 *图4：新简报使用了小陈、小赵与任务D、E、F，没有沿用第一份样例中的人物和任务。*
 
@@ -142,7 +142,7 @@ Bot 返回：“这是对话即时试跑，不是定时触发。本次没有可�
 
 Bot 返回暂停结果后，我们再次打开列表：同名任务显示“已暂停”，开关关闭。这一步有实际界面佐证。
 
-![空数据分支回复与每日工作简报已暂停的任务开关](https://img.yjfan.top/article-images/2026-11-26/grok-bot-daily-work-brief/grok-execution/05-paused-1e7d3f205a4d.webp)
+![空数据分支回复与每日工作简报已暂停的任务开关](https://cdn.pingcode.ai/site/gb/article-images/2026-11-26/grok-bot-daily-work-brief/grok-execution/05-paused-1e7d3f205a4d.webp)
 
 *图5：右侧任务显示已暂停，左侧对话保留空数据分支及暂停结果。*
 

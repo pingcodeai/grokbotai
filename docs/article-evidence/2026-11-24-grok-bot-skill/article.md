@@ -23,7 +23,7 @@
 
 本次在主 Bot 对话提交了一段虚构会议材料，要求将明确待办整理成表格。消息出现在聊天窗口里，但下方仍提示“正在显示已保存的消息”，并说明连接恢复后会自动刷新。
 
-![Grok Bot对话中的任务消息与正在显示已保存消息提示](https://img.yjfan.top/article-images/2026-11-24/grok-bot-save-task-as-skill/grok-execution/task-pending-85f45ea37d5b.webp)
+![Grok Bot对话中的任务消息与正在显示已保存消息提示](https://cdn.pingcode.ai/site/gb/article-images/2026-11-24/grok-bot-save-task-as-skill/grok-execution/task-pending-85f45ea37d5b.webp)
 
 *图 1：2026 年 11 月 24 日的真实客户端截图，已裁去私人侧栏及无关历史内容。只看到提交的消息，没有观察到 Bot 对本次任务的回复。*
 
@@ -54,7 +54,7 @@
 
 点击侧栏“连接应用”后，本次界面显示“无法加载市场”。点击重试后仍未进入列表。
 
-![Grok Bot连接应用页面显示无法加载市场](https://img.yjfan.top/article-images/2026-11-24/grok-bot-save-task-as-skill/grok-execution/market-failed-7e7c572182f4.webp)
+![Grok Bot连接应用页面显示无法加载市场](https://cdn.pingcode.ai/site/gb/article-images/2026-11-24/grok-bot-save-task-as-skill/grok-execution/market-failed-7e7c572182f4.webp)
 
 *图 2：实际打开“连接应用”后出现的错误页面。截图没有展示私有技能列表，也不能证明某个 Skill 已被移除。*
 
