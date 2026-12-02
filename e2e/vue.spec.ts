@@ -21,7 +21,7 @@ test('filters articles when a category is selected', async ({ page }) => {
 
 test('searches articles and shows an empty result', async ({ page }) => {
   await page.goto('/', { waitUntil: 'domcontentloaded' })
-  await page.getByRole('searchbox').fill('小红书')
+  await page.getByRole('searchbox').fill('小红书内容自动化工作流')
   await expect(page.locator('.article-card')).toHaveCount(1)
   await expect(page.locator('.article-card')).toContainText('小红书内容自动化工作流')
 
