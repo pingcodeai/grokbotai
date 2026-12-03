@@ -53,7 +53,7 @@ export const legacyCategoryIds: Record<string, string> = {
 export const articles: Article[] = [
 {
   "slug": "grok-bot-private-skill-other-bot",
-  "enabled": false,
+  "enabled": true,
   "number": "036",
   "categoryId": "troubleshooting",
   "category": "问题排查",
@@ -69,7 +69,7 @@ export const articles: Article[] = [
 },
 {
   "slug": "grok-bot-routine-not-running",
-  "enabled": false,
+  "enabled": true,
   "number": "037",
   "categoryId": "troubleshooting",
   "category": "问题排查",
@@ -85,7 +85,7 @@ export const articles: Article[] = [
 },
 {
   "slug": "grok-bot-mcp-connection-checklist",
-  "enabled": false,
+  "enabled": true,
   "number": "038",
   "categoryId": "getting-started",
   "category": "新手入门",
