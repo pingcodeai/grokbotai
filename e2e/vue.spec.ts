@@ -1,5 +1,5 @@
 import { test, expect } from '@playwright/test'
-import { publishedArticles } from '../src/content/articles'
+import { categories, CATEGORY_INDEX_MINIMUM, publishedArticles } from '../src/content/articles'
 
 // See here how to get started:
 // https://playwright.dev/docs/intro
@@ -16,7 +16,10 @@ test('filters articles when a category is selected', async ({ page }) => {
   const expectedArticles = publishedArticles.filter((article) => article.categoryId === 'bot-practice')
   await expect(page.locator('.article-card')).toHaveCount(expectedArticles.length)
   await expect(page.locator('.article-card h2')).toHaveText(expectedArticles.map((article) => `${article.title} ↗`))
-  await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', 'noindex,follow')
+  await expect(page.locator('meta[name="robots"]')).toHaveAttribute(
+    'content',
+    expectedArticles.length >= CATEGORY_INDEX_MINIMUM ? 'index,follow' : 'noindex,follow',
+  )
 })
 
 test('searches articles and shows an empty result', async ({ page }) => {
@@ -73,7 +76,17 @@ test('serves prerendered article content and consistent SEO URLs', async ({ requ
   const pageSitemapText = await pageSitemap.text()
   expect(pageSitemapText).toContain(`${origin}/about/`)
   expect(pageSitemapText).toContain(`${origin}/bots/`)
-  expect(pageSitemapText).not.toContain(`${origin}/category/bot-practice/`)
+  for (const category of categories.filter((item) => item.id !== 'all')) {
+    const count = publishedArticles.filter((article) => article.categoryId === category.id).length
+    const categoryUrl = `${origin}/category/${category.id}/`
+    const categoryResponse = await request.get(`/category/${category.id}/`)
+    expect(categoryResponse.ok()).toBeTruthy()
+    const categoryHtml = await categoryResponse.text()
+    const indexable = count >= CATEGORY_INDEX_MINIMUM
+    expect(pageSitemapText.includes(categoryUrl)).toBe(indexable)
+    const robotsDirective = ['noindex,follow', 'index,follow'][Number(indexable)]
+    expect(categoryHtml).toContain(`name="robots" content="${robotsDirective}"`)
+  }
   const robots = await request.get('/robots.txt')
   expect(robots.ok()).toBeTruthy()
   expect(await robots.text()).toContain(`Sitemap: ${origin}/sitemap.xml`)
