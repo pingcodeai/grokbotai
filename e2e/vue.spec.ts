@@ -82,13 +82,10 @@ test('serves prerendered article content and consistent SEO URLs', async ({ requ
     const categoryResponse = await request.get(`/category/${category.id}/`)
     expect(categoryResponse.ok()).toBeTruthy()
     const categoryHtml = await categoryResponse.text()
-    if (count >= CATEGORY_INDEX_MINIMUM) {
-      expect(pageSitemapText).toContain(categoryUrl)
-      expect(categoryHtml).toContain('name="robots" content="index,follow"')
-    } else {
-      expect(pageSitemapText).not.toContain(categoryUrl)
-      expect(categoryHtml).toContain('name="robots" content="noindex,follow"')
-    }
+    const indexable = count >= CATEGORY_INDEX_MINIMUM
+    expect(pageSitemapText.includes(categoryUrl)).toBe(indexable)
+    const robotsDirective = ['noindex,follow', 'index,follow'][Number(indexable)]
+    expect(categoryHtml).toContain(`name="robots" content="${robotsDirective}"`)
   }
   const robots = await request.get('/robots.txt')
   expect(robots.ok()).toBeTruthy()
