@@ -135,3 +135,7 @@ The Git integration does not require a Vercel token in the repository or GitHub 
 Local `.env` files and `.vercel` state are ignored by Git. GitHub checks and Vercel builds run
 independently; required checks on `main` must be configured in GitHub to prevent failed pull
 requests from merging.
+
+## 文章图片
+
+图片统一上传至 `pingcode` 存储桶，使用 `https://cdn.pingcode.ai/site/gb/`。上传配置和核验方式见 [图片上传约定](docs/image-upload.md)。

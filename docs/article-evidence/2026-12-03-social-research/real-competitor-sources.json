@@ -1,0 +1,20 @@
+{
+  "scope": "两篇直接竞品和一篇邻近入门参考；Bot报告读完配图，本地核对正文首图和部分内页；非账号全量审计，不推断互动效果",
+  "sources": [
+    {
+      "id": "A",
+      "url": "https://www.xiaohongshu.com/explore/6a2f86e8000000001c0243e5",
+      "type": "小红书图文工作流"
+    },
+    {
+      "id": "B",
+      "url": "https://www.xiaohongshu.com/explore/6b0bd3ad000000001802803c",
+      "type": "运营Skill工具清单"
+    },
+    {
+      "id": "C",
+      "url": "https://www.xiaohongshu.com/explore/6afdca37000000002b0286dc",
+      "type": "邻近Codex入门图解"
+    }
+  ]
+}

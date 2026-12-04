@@ -38,7 +38,7 @@ const escapeXml = (value: string) =>
   })
 
 const readLocalR2Config = () => {
-  const configPath = fileURLToPath(new URL('./cf.txt', import.meta.url))
+  const configPath = fileURLToPath(new URL('./prod_cf.txt', import.meta.url))
   if (!existsSync(configPath)) return null
   const values = Object.fromEntries(
     readFileSync(configPath, 'utf8')
@@ -61,14 +61,18 @@ const encodeObjectKey = (key: string) => key.split('/').map(encodeURIComponent).
 
 const uploadToLocalR2 = async (body: Buffer, fileName: string, contentType: string) => {
   const config = readLocalR2Config()
-  if (!config) throw new Error('cf.txt 缺少 Cloudflare R2 配置')
+  if (!config) throw new Error('prod_cf.txt 缺少线上 Cloudflare R2 配置')
+  if (config.CF_R2_BUCKET_NAME !== 'pingcode' || new URL(config.CF_R2_DOMAIN_URL).origin !== 'https://cdn.pingcode.ai') {
+    throw new Error('图片上传必须使用 pingcode 存储桶和 https://cdn.pingcode.ai')
+  }
   const endpointValue = /^https?:\/\//.test(config.CF_R2_ENDPOINT)
     ? config.CF_R2_ENDPOINT
     : `https://${config.CF_R2_ENDPOINT}`
   const endpoint = new URL(endpointValue)
   const extension = fileName.match(/\.[a-zA-Z0-9]+$/)?.[0].toLowerCase() ?? '.png'
   const datePrefix = new Date().toISOString().slice(0, 10)
-  const objectKey = `article-images/${datePrefix}/${Date.now()}-${crypto.randomUUID().slice(0, 8)}${extension}`
+  const keyPrefix = (config.CF_R2_KEY_PREFIX || 'site/gb').replace(/^\/+|\/+$/g, '')
+  const objectKey = `${keyPrefix}/article-images/${datePrefix}/${Date.now()}-${crypto.randomUUID().slice(0, 8)}${extension}`
   const encodedPath = `/${encodeURIComponent(config.CF_R2_BUCKET_NAME)}/${encodeObjectKey(objectKey)}`
   const uploadUrl = new URL(encodedPath, endpoint)
   const now = new Date()
@@ -97,7 +101,7 @@ const uploadToLocalR2 = async (body: Buffer, fileName: string, contentType: stri
     body,
   })
   if (!response.ok) throw new Error(`R2 上传失败（${response.status}）`)
-  return `${config.CF_R2_DOMAIN_URL.replace(/\/$/, '')}/${objectKey}`
+  return `${config.CF_R2_DOMAIN_URL.replace(/\/$/, '')}/${objectKey}?v=${bodyHash.slice(0, 12)}`
 }
 
 const readRequestBody = (request: IncomingMessage) =>
