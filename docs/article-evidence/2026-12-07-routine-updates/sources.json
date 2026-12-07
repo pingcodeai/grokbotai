@@ -1,0 +1,21 @@
+{
+  "checkedOn": "2026-12-07",
+  "scope": "Official desktop changelog; no end-to-end trigger test; author suggestions distinguished from release facts",
+  "sources": [
+    {
+      "version": "1.4.0",
+      "date": "2026-11-30",
+      "url": "https://grok.com/product/bot/changelog#v1.4.0"
+    },
+    {
+      "version": "1.6.0",
+      "date": "2026-12-01",
+      "url": "https://grok.com/product/bot/changelog#v1.6.0"
+    },
+    {
+      "version": "1.7.0",
+      "date": "2026-12-03",
+      "url": "https://grok.com/product/bot/changelog#v1.7.0"
+    }
+  ]
+}
