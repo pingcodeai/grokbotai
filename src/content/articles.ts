@@ -52,6 +52,23 @@ export const legacyCategoryIds: Record<string, string> = {
 
 export const articles: Article[] = [
 {
+  "slug": "grok-bot-download-first-task",
+  "enabled": true,
+  "number": "044",
+  "categoryId": "getting-started",
+  "category": "新手入门",
+  "title": "Grok Bot 下载入口在哪？官方安装包和首次使用",
+  "description": "找到 Grok Bot 官方桌面客户端下载入口，按系统和芯片选择安装包，再看一段会议记录如何整理成待确认事项。",
+  "date": "2026-12-10",
+  "displayDate": "2026.12.10",
+  "readingTime": 5,
+  "format": "markdown",
+  "inlineImageLoading": "eager",
+  "markdown": "# Grok Bot 下载入口在哪？官方安装包和首次使用\n\nGrok Bot 桌面版从哪里下载？打开[官方客户端下载页](https://cursor.com/download/bot)，按电脑系统和处理器架构选择安装包。页面页头目前显示 Grok Build，下载区标题仍为“Download Grok Bot”。\n\n| 电脑系统 | 页面提供的安装包 |\n| --- | --- |\n| macOS | Mac（Apple Silicon）、Mac（Intel） |\n| Windows | Windows（x64）、Windows（ARM64） |\n| Linux | .deb、RPM、AppImage，分别提供 x64 和 ARM64 |\n\n![Grok Bot 官方桌面客户端下载页面，展示 macOS、Windows 和 Linux 安装包](https://cdn.pingcode.ai/site/gb/article-images/2026-12-10/1796873953679-d9a235ad.webp?v=963f40fd3836)\n\n*图：官方下载页列出的桌面端安装选项。*\n\n下载并安装后，可以先把一段会议记录交给 Bot 整理。本次我在本地 Grok Bot 中提交了这项任务：\n\n~~~text\n请根据下面的会议记录，按“事项、负责人、截止日期、状态”整理成表格。\n没有写明的信息标为“未提供”，不要猜；最后列出需要确认的内容。\n\n1）新手指南初稿计划周五前整理，负责人林同学，状态进行中。\n2）核对官方入口链接，负责人小陈，截止日期未提供，状态待办。\n3）会议没有提到封面负责人。\n~~~\n\n## Grok Bot 返回了什么\n\nBot整理出三行：新手指南初稿由林同学负责，截止日期为“周五前”，状态进行中；核对官方入口链接由小陈负责，截止日期为“未提供”，状态待办；“封面”一行的负责人、截止日期和状态都标为“未提供”。\n\n![本地 Grok Bot 根据会议记录整理事项表并列出需要确认的信息](https://cdn.pingcode.ai/site/gb/article-images/2026-12-10/1796890593893-3696301c.webp?v=aced5a5b49dc)\n\n*图：本次在本地 Grok Bot 中提交会议记录后，客户端返回的结果。*\n\n这里有一处需要人工判断：会议只提到没有写封面负责人，Bot却把“封面”单独列为一项。原记录并没有明确说封面本身是一项任务，不能直接把这行当成已经确认的待办。\n\nBot还列出需要补充的信息：封面负责人、截止日期和状态；官方入口链接的截止日期；以及“周五前”具体指哪一天。对照原始会议记录后，再向相关人员确认这些内容。\n\n## 用自己的记录时\n\n检查整理结果时，先看事项有没有遗漏、负责人和状态是否对应，再核对空缺和相对日期。像“周五前”这样的说法，最好补成具体日期；来源里没写的内容则标为“未提供”，不要让 Bot 按常识补齐。\n\n这次操作是在本地 Grok Bot 当前对话中完成的，没有重新安装客户端、连接外部应用或创建 Routine；截图展示的是手动整理过程。",
+  "image": "https://cdn.pingcode.ai/site/gb/article-images/2026-12-10/1796896260797-4682e1fe.webp?v=59624f674747",
+  "imageAlt": "Grok Bot 下载入口和首次使用指南封面，展示支持多平台的桌面客户端下载页"
+},
+{
   "slug": "grok-bot-automation-tasks",
   "enabled": true,
   "number": "043",
