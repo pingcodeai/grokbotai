@@ -52,6 +52,23 @@ export const legacyCategoryIds: Record<string, string> = {
 
 export const articles: Article[] = [
 {
+  "slug": "grok-bot-pricing-plans-guide",
+  "enabled": true,
+  "number": "045",
+  "categoryId": "getting-started",
+  "category": "新手入门",
+  "title": "Grok Bot 多少钱？各套餐适合什么人",
+  "description": "对照官方个人与团队套餐价格、Grok Bot 使用资格和共享用量，再按聊天、日常委派和团队协作需求选择。",
+  "date": "2026-12-11",
+  "displayDate": "2026.12.11",
+  "readingTime": 7,
+  "format": "markdown",
+  "inlineImageLoading": "eager",
+  "image": "https://cdn.pingcode.ai/site/gb/article-images/2026-12-11/1796969471403-7567ba87.webp?v=973701551d40",
+  "imageAlt": "Grok Bot 套餐价格与适用人群封面，展示体验版、标准版和专业版的月费对比",
+  "markdown": "# Grok Bot 多少钱？各套餐适合什么人\n\n选套餐先看一个问题：你需要的是 Grok 聊天，还是要让 Grok Bot 替你操作连接的工具、网站和文件？当前官方 The X Subscription 个人套餐中，Free 和 Plus 不包含 Grok Bot；Premium、Super、Ultra 才包含。新用户目前从 The X Subscription 开始，旧的 Grok Build、SuperGrok 和 X Premium 套餐则会继续按原方案运行。\n\n## 官方个人套餐价格\n\nSpaceXSI 官方帮助中心列出的 The X Subscription 价格如下。年付括号内是折算后的月均价；“Included usage”是相对用量档位，不代表固定的 Bot 运行次数。\n\n| 套餐 | 月付 | 年付 | 官方标注用量 | 包含 Grok Bot |\n| --- | ---: | ---: | ---: | --- |\n| Free | $0 | $0 | Limited | 否 |\n| Plus | $8/月 | $80/年（约 $7/月） | Base | 否 |\n| Premium | $30/月 | $300/年（约 $25/月） | 4× | 是 |\n| Super | $100/月 | $1,000/年（约 $84/月） | 15× | 是 |\n| Ultra | $200/月 | $2,000/年（约 $167/月） | 50× | 是 |\n\n![SpaceXSI 官方套餐表与 Grok Bot 包含范围](https://cdn.pingcode.ai/site/gb/article-images/2026-12-11/1796957682597-05685254.webp?v=14934147ea63)\n\n*图：官方定价说明页。页面标注最后更新于 2026 年 12 月 8 日。*\n\n这是官方列出的清单价，不含可能产生的销售税。页面同时提醒，当前价格、包含用量和条款以 [x.ai/pricing](https://x.ai/pricing) 为准；结账前应再核对自己账户里显示的价格。\n\n## 按你要做的事来选\n\n**只想用 Grok 聊天，不需要 Bot 执行任务：Free 或 Plus。** 两档都不包含 Grok Bot。Plus 相比 Free 提供 Base 档订阅用量，但如果目标是让 Bot 处理连接器、文件或后台任务，单买 Plus 不够。\n\n**想开始把日常小任务交给 Bot：先看 Premium。** 这是 The X Subscription 里包含 Grok Bot 的入门档，官方标注用量为 4×。适合先试着整理邮件、会议记录或资料清单的人。是否够用要看你同时使用 Grok、Grok Bot 和 Grok Build 的总量，不能只按消息条数估算。\n\n**每周经常让 Bot 跑较长、多步骤的任务：比较 Super。** 官方列出的用量档位是 15×，高于 Premium。如果账户 Usage 页面显示当前共享用量经常提前耗尽，再考虑升档；如果用量还充足，暂时升级未必有必要。\n\n**Bot 已成为高频工作工具，再评估 Ultra。** Ultra 是官方表格中最高的 50× 用量档。它适合确实需要更大共享用量、并且能从工作中获得相应价值的人。不要只因为“最高档”就默认选它，先看账户里的实际消耗和续费预算。\n\n这些是按官方套餐包含范围和用量档位作出的选择建议，不是官方对职业或团队规模的硬性分类。任务长短、工具调用和模型类型都会影响消耗。\n\n## 团队怎么配座位\n\n团队套餐按席位收费，Premium、Super 和 Ultra 分别列为每席 $30、$100 和 $200。团队可给不同成员分配不同档位：需要 Bot 的成员配 Premium，工作量较大的成员再考虑 Super 或 Ultra。Plus 不提供团队席位。\n\n每个付费席位有自己的周用量池，不会和同事共用；团队的预付余额则由工作区统一管理，用来支付额外用量。这样配座位时，可以按每个人实际要做的工作分档，不必让所有人都上最高档。\n\n![官方说明：每个付费席位有独立周用量池，额外用量由充值余额支付](https://cdn.pingcode.ai/site/gb/article-images/2026-12-11/1796957623960-f3f3c955.webp?v=bcbf9686db75)\n\n*图：官方用量说明页。工作区可共享预付余额，但每个席位的套餐用量分别计算。*\n\n团队价目和个人订阅页的购买入口可能不同，创建团队或邀请成员前，以账户结账页显示的席位价格和计费周期为准。\n\n## 订阅费以外，还要看用量怎么扣\n\nThe X Subscription 的 Grok、Grok Bot 和 Grok Build 共用符合条件的第一方周用量池，不是 Bot 另有一份可叠加额度。不同操作消耗速度不同，官方说明也指出，用量取决于产品和任务活动；不能把“发了几条消息”直接当作费用估算。\n\n周用量用完后，继续使用可能计入 Additional Usage，并从预付余额扣除。Grok Build 中调用第三方模型则从第一次使用起就不包含在订阅池内。Auto Top-up 是可选设置；如果不想产生超出周用量的支出，先检查自动充值是否开启，并设置月度额外用量上限。\n\n在 Grok Bot 的 Settings → Usage & billing，或 grok.com/dashboard 的 Usage 页面，可以查看当前用量和下次重置时间。套餐是否合适，最终看这里的实际消耗。\n\n## 老用户先确认账户类型\n\n这张价格表面向 The X Subscription。已有 Grok Build、SuperGrok 或 X Premium 的账户会继续使用原套餐，切换到 The X Subscription 是可选操作。旧账户获得 Grok Bot 权限的方式和用量规则可能不同；不要只看套餐名称就重复购买或切换，先检查 Grok Bot 自己的 Usage & billing 页面和官方 FAQ。切换账户体系前，也要读清官方的合并说明。\n\n部分账户可能会在开通页面看到 Start trial。官方 FAQ 说，这类试用按使用额度和 7 天窗口计算；是否出现取决于账户，不能假设所有人都有。\n\n## 选择前快速核对\n\n1. 你要的是 Grok 聊天还是 Grok Bot？Free 和 Plus 不含 Bot。\n2. 个人还是团队？团队按席位配档，每席有自己的周用量池。\n3. 当前用量是否真的不够？到 Usage 页面查看消耗与重置时间。\n4. 是否会触发额外收费？确认预付余额、Auto Top-up 和月度上限。\n5. 你是新账户还是已有 Grok Build / SuperGrok 账户？先按自己的账户类型核对资格。\n\n### 官方资料\n\n- [The X Subscription 定价说明](https://docs.grok.com/x-subscription/pricing)（官方页面标注：2026 年 12 月 8 日更新）\n- [Grok Bot 常见问题：费用、套餐和试用](https://docs.grok.com/grok-bot/faq)\n- [套餐用量池和额外用量说明](https://docs.grok.com/x-subscription/usage-limits)\n- [团队席位说明](https://docs.grok.com/x-subscription/team-plans)\n"
+},
+{
   "slug": "grok-bot-download-first-task",
   "enabled": true,
   "number": "044",
