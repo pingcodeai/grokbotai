@@ -33,13 +33,13 @@ Grok Bot 报告已读取三篇的正文与配图；本地另行核对了正文�
 最后提出自己的文章方案，不能照搬原文标题、句子和版式。
 ~~~
 
-![Grok Bot 根据真实竞品提出差异化内容方案](https://cdn.pingcode.ai/site/gb/article-images/2026-12-03/xiaohongshu-competitor-breakdown/grok-execution/bot-ec127a748b0e.webp?v=ec127a748b0e)
+![Grok Bot 根据真实竞品提出差异化内容方案](https://cdn.picode.ai/site/gb/article-images/2026-12-03/xiaohongshu-competitor-breakdown/grok-execution/bot-ec127a748b0e.webp?v=ec127a748b0e)
 
 竞品分析需要比较具体做法。比如，“信息丰富”不够具体；“每个工具都写功能、适合人群和亮点，方便读者逐项筛选”，才说明了值得参考的地方。
 
 ## A 的优势：先给读者一张工作地图
 
-![工作流型笔记以流程区块交代选题出稿和复盘](https://cdn.pingcode.ai/site/gb/article-images/2026-12-03/xiaohongshu-competitor-breakdown/grok-execution/a-f7da718c075d.webp?v=f7da718c075d)
+![工作流型笔记以流程区块交代选题出稿和复盘](https://cdn.picode.ai/site/gb/article-images/2026-12-03/xiaohongshu-competitor-breakdown/grok-execution/a-f7da718c075d.webp?v=f7da718c075d)
 
 A 的标题把工具和任务放在一起：“Codex”对应工具，“小红书工作流”对应使用场景。“给自己搭了一个”的说法把文章落在个人做法上，而不是罗列一组抽象功能。
 
@@ -53,13 +53,13 @@ A 的标题把工具和任务放在一起：“Codex”对应工具，“小红�
 
 ## B 的优势：把工具名整理成筛选资料
 
-![工具清单型笔记按功能人群和亮点组织内容](https://cdn.pingcode.ai/site/gb/article-images/2026-12-03/xiaohongshu-competitor-breakdown/grok-execution/b-7699ddd1a696.webp?v=7699ddd1a696)
+![工具清单型笔记按功能人群和亮点组织内容](https://cdn.picode.ai/site/gb/article-images/2026-12-03/xiaohongshu-competitor-breakdown/grok-execution/b-7699ddd1a696.webp?v=7699ddd1a696)
 
 B 的标题用“GitHub”“小红书运营 Skill”明确内容范围，“最近爆火”则增加了关注理由。这个热度说法属于原笔记的表述，本次没有独立核实，不能当作工具排名依据。
 
 它的首图没有只放一个大标题，而是直接进入第一个工具：功能、适合人群、核心亮点和仓库地址。下一页介绍另一个工具时，仍沿用类似结构。
 
-![工具清单内页沿用统一字段帮助筛选](https://cdn.pingcode.ai/site/gb/article-images/2026-12-03/xiaohongshu-competitor-breakdown/grok-execution/b-inner-80a8ac62fae7.webp?v=80a8ac62fae7)
+![工具清单内页沿用统一字段帮助筛选](https://cdn.picode.ai/site/gb/article-images/2026-12-03/xiaohongshu-competitor-breakdown/grok-execution/b-inner-80a8ac62fae7.webp?v=80a8ac62fae7)
 
 这种组织的好处是便于筛选。读者可以先看适合人群，再判断功能是否对应自己的任务，最后找到仓库继续了解。正文集中列出多个工具，适合已经知道自己要做图、写稿或整理资料，但还没决定用什么的人。
 
@@ -71,7 +71,7 @@ B 的标题用“GitHub”“小红书运营 Skill”明确内容范围，“最
 
 ## C 的优势：把术语放回界面里解释
 
-![入门教程以界面标注解释软件入口](https://cdn.pingcode.ai/site/gb/article-images/2026-12-03/xiaohongshu-competitor-breakdown/grok-execution/c-4b87af0e5504.webp?v=4b87af0e5504)
+![入门教程以界面标注解释软件入口](https://cdn.picode.ai/site/gb/article-images/2026-12-03/xiaohongshu-competitor-breakdown/grok-execution/c-4b87af0e5504.webp?v=4b87af0e5504)
 
 C 的首图用“Codex 从入门到精通”给出较大的内容承诺，再通过“上”和副标题限定为基础部分。主体放的是软件界面，用红色编号和箭头标出侧栏、输入位置、项目选择与权限等入口。
 

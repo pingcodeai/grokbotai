@@ -62,8 +62,8 @@ const encodeObjectKey = (key: string) => key.split('/').map(encodeURIComponent).
 const uploadToLocalR2 = async (body: Buffer, fileName: string, contentType: string) => {
   const config = readLocalR2Config()
   if (!config) throw new Error('prod_cf.txt 缺少线上 Cloudflare R2 配置')
-  if (config.CF_R2_BUCKET_NAME !== 'pingcode' || new URL(config.CF_R2_DOMAIN_URL).origin !== 'https://cdn.pingcode.ai') {
-    throw new Error('图片上传必须使用 pingcode 存储桶和 https://cdn.pingcode.ai')
+  if (config.CF_R2_BUCKET_NAME !== 'picode' || new URL(config.CF_R2_DOMAIN_URL).origin !== 'https://cdn.picode.ai') {
+    throw new Error('图片上传必须使用 picode 存储桶和 https://cdn.picode.ai')
   }
   const endpointValue = /^https?:\/\//.test(config.CF_R2_ENDPOINT)
     ? config.CF_R2_ENDPOINT

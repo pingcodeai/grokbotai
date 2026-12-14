@@ -8,13 +8,13 @@
 
 本次在“管理插件和技能”的已安装区域，看到了 Cloudflare 条目，说明为“1 个连接器、16 项技能”，旁边仍显示“连接”。
 
-[![已安装Cloudflare插件显示连接器与技能数量和连接按钮](https://cdn.pingcode.ai/site/gb/article-images/2026-12-02/bot-troubleshooting-guides/grok-execution/07-installed-status-cfb3f1a51641.webp)](https://cdn.pingcode.ai/site/gb/article-images/2026-12-02/bot-troubleshooting-guides/grok-execution/07-installed-status-cfb3f1a51641.webp)
+[![已安装Cloudflare插件显示连接器与技能数量和连接按钮](https://cdn.picode.ai/site/gb/article-images/2026-12-02/bot-troubleshooting-guides/grok-execution/07-installed-status-cfb3f1a51641.webp)](https://cdn.picode.ai/site/gb/article-images/2026-12-02/bot-troubleshooting-guides/grok-execution/07-installed-status-cfb3f1a51641.webp)
 
 *图1：已安装条目与连接按钮同时存在，不能仅凭安装状态判断账号访问已经可用。*
 
 点击条目进入详情，页面写明这套插件包含 Cloudflare 平台指导 Skills 与 MCP server。下方分别列出应用连接器和技能，能看到 `agents-sdk`、`basin`、`cloudflare` 等名称。
 
-[![Cloudflare插件详情分别显示应用连接器与技能列表](https://cdn.pingcode.ai/site/gb/article-images/2026-12-02/bot-troubleshooting-guides/grok-execution/08-connector-detail-df6f8646e055.webp)](https://cdn.pingcode.ai/site/gb/article-images/2026-12-02/bot-troubleshooting-guides/grok-execution/08-connector-detail-df6f8646e055.webp)
+[![Cloudflare插件详情分别显示应用连接器与技能列表](https://cdn.picode.ai/site/gb/article-images/2026-12-02/bot-troubleshooting-guides/grok-execution/08-connector-detail-df6f8646e055.webp)](https://cdn.picode.ai/site/gb/article-images/2026-12-02/bot-troubleshooting-guides/grok-execution/08-connector-detail-df6f8646e055.webp)
 
 *图2：本次只查看公开插件说明，没有打开授权流程或调用云端资源。*
 
