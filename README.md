@@ -138,4 +138,4 @@ requests from merging.
 
 ## 文章图片
 
-图片统一上传至 `pingcode` 存储桶，使用 `https://cdn.pingcode.ai/site/gb/`。上传配置和核验方式见 [图片上传约定](docs/image-upload.md)。
+图片统一上传至 `picode` 存储桶，使用 `https://cdn.picode.ai/site/gb/`。上传配置和核验方式见 [图片上传约定](docs/image-upload.md)。

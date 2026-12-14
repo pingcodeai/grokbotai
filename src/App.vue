@@ -4,12 +4,12 @@ import { RouterLink, RouterView } from 'vue-router'
 const footerQrCodes = [
   {
     label: '公众号',
-    src: 'https://cdn.pingcode.ai/site/gb/site-assets/migrated/public/images/grok-bot-public-account-qr-090197312f33.webp',
+    src: 'https://cdn.picode.ai/site/gb/site-assets/migrated/public/images/grok-bot-public-account-qr-090197312f33.webp',
     alt: 'Grok Bot 实验室公众号二维码',
   },
   {
     label: '视频号',
-    src: 'https://cdn.pingcode.ai/site/gb/site-assets/migrated/public/images/grok-bot-video-account-qr-e819b8042d97.webp',
+    src: 'https://cdn.picode.ai/site/gb/site-assets/migrated/public/images/grok-bot-video-account-qr-e819b8042d97.webp',
     alt: 'Grok Bot 实验室视频号二维码',
   },
 ]
@@ -40,7 +40,7 @@ const footerQrCodes = [
         <div class="nav-actions">
           <a
             class="button nav-cta"
-            href="https://pingcode.ai/"
+            href="https://picode.ai/"
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -79,7 +79,7 @@ const footerQrCodes = [
             <RouterLink to="/bots/">Bot 市场</RouterLink>
             <RouterLink to="/about/">关于本站</RouterLink>
             <a href="https://github.com/pingcodeai/grokbotai" target="_blank" rel="noopener noreferrer">GitHub 项目</a>
-            <a href="https://pingcode.ai/" target="_blank" rel="noopener noreferrer">PingCode AI</a>
+            <a href="https://picode.ai/" target="_blank" rel="noopener noreferrer">picode AI</a>
           </div>
         </nav>
 

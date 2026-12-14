@@ -20,7 +20,7 @@
 
 我们给分析 Bot 八条虚构评论，其中 C8 明确是 C1 的重复导出。要求每条只归一个主类，输出编号和条数，不把读者的提问当成产品功能。
 
-![Grok Bot 对虚构评论去重归类并保留记录编号](https://cdn.pingcode.ai/site/gb/article-images/2026-12-03/social-research-practice/grok-execution/01-comments-0ce098a57ec1.webp?v=0ce098a57ec1)
+![Grok Bot 对虚构评论去重归类并保留记录编号](https://cdn.picode.ai/site/gb/article-images/2026-12-03/social-research-practice/grok-execution/01-comments-0ce098a57ec1.webp?v=0ce098a57ec1)
 
 *分析 Bot 的真实回复。输入是教学样例，不是从小红书采集的评论。*
 
@@ -45,7 +45,7 @@ N2互动率最高，照搬标题即可。
 
 这段错稿是人为设计的测试材料，不是分析 Bot 原先的结论。
 
-![复核 Bot 第一版答复含无依据推断，需要继续修正](https://cdn.pingcode.ai/site/gb/article-images/2026-12-03/social-research-practice/grok-execution/03-review-first-f11afb026b7a.webp?v=f11afb026b7a)
+![复核 Bot 第一版答复含无依据推断，需要继续修正](https://cdn.picode.ai/site/gb/article-images/2026-12-03/social-research-practice/grok-execution/03-review-first-f11afb026b7a.webp?v=f11afb026b7a)
 
 *复核 Bot 的第一版答复含有错误，不能直接采用。*
 

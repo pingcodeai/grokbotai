@@ -8,13 +8,13 @@
 
 打开侧栏的“连接应用”，进入“你的插件”。本次客户端显示“管理插件和技能”，下面有“私有技能”列表，其中能找到之前的写稿流程。
 
-[![另一个Bot的管理页面显示已有的小红书写稿私有技能](https://cdn.pingcode.ai/site/gb/article-images/2026-12-02/bot-troubleshooting-guides/grok-execution/01-private-library-108c8d99dc8c.webp)](https://cdn.pingcode.ai/site/gb/article-images/2026-12-02/bot-troubleshooting-guides/grok-execution/01-private-library-108c8d99dc8c.webp)
+[![另一个Bot的管理页面显示已有的小红书写稿私有技能](https://cdn.picode.ai/site/gb/article-images/2026-12-02/bot-troubleshooting-guides/grok-execution/01-private-library-108c8d99dc8c.webp)](https://cdn.picode.ai/site/gb/article-images/2026-12-02/bot-troubleshooting-guides/grok-execution/01-private-library-108c8d99dc8c.webp)
 
 *图1：实际技能条目，截图只保留本次教学使用的部分。*
 
 继续点击名称，详情里能看到“私有技能”状态、名称、描述和指令。指令仍然要求只用本次产品资料，不猜参数方向、不把外尺寸当内尺寸，并且只在对话中交稿。
 
-[![打开已保存Skill详情核对名称与通用指令](https://cdn.pingcode.ai/site/gb/article-images/2026-12-02/bot-troubleshooting-guides/grok-execution/02-skill-detail-1920ffdc9618.webp)](https://cdn.pingcode.ai/site/gb/article-images/2026-12-02/bot-troubleshooting-guides/grok-execution/02-skill-detail-1920ffdc9618.webp)
+[![打开已保存Skill详情核对名称与通用指令](https://cdn.picode.ai/site/gb/article-images/2026-12-02/bot-troubleshooting-guides/grok-execution/02-skill-detail-1920ffdc9618.webp)](https://cdn.picode.ai/site/gb/article-images/2026-12-02/bot-troubleshooting-guides/grok-execution/02-skill-detail-1920ffdc9618.webp)
 
 *图2：核对的是已保存配置，没有修改或公开技能。*
 
@@ -35,7 +35,7 @@
 
 实际操作还提供了此前留档中的技能编号作为名称查找失败后的备用信息。Bot 回复：中文名称没有匹配到，改用提供的编号后加载成功，标题与目标技能一致。
 
-[![新Bot报告按名称未找到而按已有编号加载成功](https://cdn.pingcode.ai/site/gb/article-images/2026-12-02/bot-troubleshooting-guides/grok-execution/03-skill-found-66ebcb0e30dd.webp)](https://cdn.pingcode.ai/site/gb/article-images/2026-12-02/bot-troubleshooting-guides/grok-execution/03-skill-found-66ebcb0e30dd.webp)
+[![新Bot报告按名称未找到而按已有编号加载成功](https://cdn.picode.ai/site/gb/article-images/2026-12-02/bot-troubleshooting-guides/grok-execution/03-skill-found-66ebcb0e30dd.webp)](https://cdn.picode.ai/site/gb/article-images/2026-12-02/bot-troubleshooting-guides/grok-execution/03-skill-found-66ebcb0e30dd.webp)
 
 *图3：这是Bot对查找过程的说明；技能详情是可独立查看的配置证据。*
 

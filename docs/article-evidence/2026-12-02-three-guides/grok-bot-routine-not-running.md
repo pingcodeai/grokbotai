@@ -8,7 +8,7 @@
 
 本次新建“流程排查演示”，从顶部名称进入对话详情。动态面板能看到“创建例行任务”建议，下面是“Bot 的电脑”，当时显示休眠中。
 
-[![Grok Bot对话详情中的创建例行任务入口与电脑状态](https://cdn.pingcode.ai/site/gb/article-images/2026-12-02/bot-troubleshooting-guides/grok-execution/05-routine-entry-6a0b21e5b93f.webp)](https://cdn.pingcode.ai/site/gb/article-images/2026-12-02/bot-troubleshooting-guides/grok-execution/05-routine-entry-6a0b21e5b93f.webp)
+[![Grok Bot对话详情中的创建例行任务入口与电脑状态](https://cdn.picode.ai/site/gb/article-images/2026-12-02/bot-troubleshooting-guides/grok-execution/05-routine-entry-6a0b21e5b93f.webp)](https://cdn.picode.ai/site/gb/article-images/2026-12-02/bot-troubleshooting-guides/grok-execution/05-routine-entry-6a0b21e5b93f.webp)
 
 *图1：这是创建入口，不是已经保存的Routine，也没有显示历史运行。*
 
@@ -34,7 +34,7 @@
 
 Bot 的真实回复把问题分开：没有历史记录可以由尚未首次触发解释；未上传文件是另一个输入问题，不能把它写成已经发生的读取失败。
 
-[![Grok Bot诊断首次触发时间与未上传输入文件](https://cdn.pingcode.ai/site/gb/article-images/2026-12-02/bot-troubleshooting-guides/grok-execution/06-routine-diagnosis-2ca177d5345c.webp)](https://cdn.pingcode.ai/site/gb/article-images/2026-12-02/bot-troubleshooting-guides/grok-execution/06-routine-diagnosis-2ca177d5345c.webp)
+[![Grok Bot诊断首次触发时间与未上传输入文件](https://cdn.picode.ai/site/gb/article-images/2026-12-02/bot-troubleshooting-guides/grok-execution/06-routine-diagnosis-2ca177d5345c.webp)](https://cdn.picode.ai/site/gb/article-images/2026-12-02/bot-troubleshooting-guides/grok-execution/06-routine-diagnosis-2ca177d5345c.webp)
 
 *图2：实际对话回复，诊断依据为虚构配置，没有操作真实计划。*
 
