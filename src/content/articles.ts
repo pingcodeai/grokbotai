@@ -554,6 +554,101 @@ export function findArticle(slug: string | string[] | undefined) {
   return publishedArticles.find((article) => article.slug === slug)
 }
 
+const downloadGuide = articles.find((article) => article.slug === 'grok-bot-download-first-task')
+
+if (downloadGuide) {
+  Object.assign(downloadGuide, {
+    title: 'Grok Bot 怎么下载？各平台官方入口与安装须知',
+    description:
+      '按 Grok Bot 官方下载页核对 macOS、Windows、Linux、iOS 和 Android 的安装入口，并说明 Android APK 的页面现状与第三方安装包的安全检查方法。',
+    updatedDate: '2026-12-16',
+    readingTime: 7,
+    image:
+      'https://cdn.picode.ai/site/gb/article-images/2026-12-16/grok-bot-download-cover-0f9cef0b6c82.webp?v=0f9cef0b6c82',
+    imageAlt: 'Grok Bot 下载指南封面，展示各平台官方入口和多设备安装示意',
+    markdown: `# Grok Bot 怎么下载？各平台官方入口与安装须知
+
+搜索 Grok Bot 下载时，先确认入口来自官方页面。搜索广告、第三方下载站和聊天群文件都可能使用相似的产品名称或图标。本文对照 Grok Bot 官方下载页，逐个平台核对入口，再说明 Android 页面列出的渠道，以及遇到 APK 文件时可以检查什么。
+
+## 从官方下载页选择系统和安装包
+
+在浏览器地址栏打开 [Grok Bot 官方下载页](https://grok.com/bot/download)，按设备选择对应入口。页面当前列出了这些平台：
+
+| 平台 | 官方页面列出的入口 |
+| --- | --- |
+| macOS | Apple Silicon 或 Intel，提供 .dmg |
+| Windows | x64 安装程序 |
+| Linux | x64 和 arm64，提供 .deb、AppImage 或 .rpm |
+| iOS | 从 App Store 获取，支持 iPhone 和 iPad |
+| Android | 从 Google Play 获取 |
+
+桌面端先核对处理器架构；Linux 用户还要匹配发行版支持的包格式。手机端从官方页跳转到对应应用商店，安装前核对应用名称和开发者。
+
+![Grok Bot 官方下载页展示 macOS、Windows、Linux、iOS 和 Android 的安装入口](https://cdn.picode.ai/site/gb/grok-bot-download-guide/grok-bot-download-guide-official-top.webp)
+
+*图：Grok Bot 官方下载页的各平台入口。*
+
+## Android 官方页面列出 Google Play
+
+官方下载页的 Android 卡片写着“From Google Play”，按钮会跳转到 Google Play 上的 Grok Bot 条目。商店页面显示的开发者名称为 SpaceX Super Intelligence。
+
+![官方下载页中的 Android 卡片写明从 Google Play 获取](https://cdn.picode.ai/site/gb/grok-bot-download-guide/grok-bot-download-guide-official-android.webp)
+
+*图：官方页面为 Android 提供的 Google Play 入口。*
+
+![Google Play 上的 Grok Bot 应用条目及开发者名称](https://cdn.picode.ai/site/gb/grok-bot-download-guide/grok-bot-download-guide-google-play.webp)
+
+*图：从官方下载页进入商店后，核对应用名称和开发者。截图只展示条目，没有点击安装。*
+
+需要准确区分的是：官方下载页当前列出的 Android 渠道是 Google Play，页面没有提供 APK 文件或 APK 直链。这只能说明该页面展示了什么，不能据此推断官方在任何其他位置都没有 APK。
+
+如果搜索结果、网盘或聊天群直接提供 APK，不要只凭文件名、图标或发布者的说法判断它是官方版本。先返回官方下载页；如果无法从官方入口确认文件来源和签名信息，就不要安装。
+
+## 第三方 APK 安装前，先看来源和保护提示
+
+Google Play Protect 会检查从 Google Play 安装的应用，也会扫描来自其他来源的应用。发现可能有害的应用时，它可能发出警告、阻止安装，或停用、移除应用。保持这项保护开启，可以增加一道检查，但不能代替对下载来源的确认。
+
+![Google Play 帮助说明 Play Protect 会检查应用并在发现风险时提醒用户](https://cdn.picode.ai/site/gb/grok-bot-download-guide/grok-bot-download-guide-play-protect.webp)
+
+*图：Google Play Protect 官方帮助页说明的检查与提醒机制。*
+
+拿到 APK 后，可以按这个顺序判断：
+
+1. 核对下载地址是否从 grok.com/bot/download 的官方入口进入。
+2. 对照应用商店中的应用名称和开发者信息。
+3. 如果来源无法追溯，或找不到官方页面对应的文件及签名信息，不要安装。
+4. 安装前后保留 Play Protect 扫描；出现风险提示时停止安装，不要关闭保护来绕过提示。
+5. 留意应用要求的权限。与功能无关的敏感权限、要求提供账号密码或验证码的第三方页面，都应当谨慎处理。
+
+Play Protect 的检测不是安全保证；同样，安装包能正常打开也不能证明来源可信。
+
+## 安装后再登录和连接工具
+
+官方下载页说明，各平台可以使用同一账号登录。登录前检查浏览器域名或应用商店来源，不要把密码填入第三方下载站的“验证”页面。
+
+后续如果 Grok Bot 要连接邮件、云盘或其他工具，先看清授权页面展示的账户和权限范围，只开启当前任务需要的权限。下载、安装和登录是几件不同的事，完成安装不意味着需要立即连接所有应用。
+
+## 用本机 Grok Bot 整理官方入口，再回网页核对
+
+我在本机 Grok Bot 中要求它读取官方下载安装页，把 macOS、Windows、Linux、iOS 和 Android 的安装方式整理成表格。随后我回到官方页面逐项核对平台、架构和商店入口。整理结果与页面一致：Android 指向 Google Play，官方下载安装页没有列 APK 直链。
+
+![本机 Grok Bot 根据官方下载页整理的多平台安装渠道表](https://cdn.picode.ai/site/gb/grok-bot-download-guide/grok-bot-download-guide-bot-verification.webp)
+
+*图：本机 Grok Bot 的整理结果；我按官方原页面复核了表格内容。*
+
+这次只读取并整理网页，没有点击下载或安装。
+
+## 官方页面
+
+- [Grok Bot 官方下载页](https://grok.com/bot/download)
+- [Google Play 上的 Grok Bot](https://play.google.com/store/apps/details?id=ai.x.grok.bot)
+- [Google Play Protect：应用安全与隐私说明](https://support.google.com/googleplay/answer/2812853?hl=zh-Hans)
+
+下载入口、平台支持和应用商店信息可能更新，安装前以官方页面及商店当前显示内容为准。
+`,
+  })
+}
+
 // Existing articles remain visible unless explicitly switched off.
 export const publishedArticles = articles.filter((article) => article.enabled !== false)
 
