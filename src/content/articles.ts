@@ -53,7 +53,7 @@ export const legacyCategoryIds: Record<string, string> = {
 export const articles: Article[] = [
   {
     "slug": "grok-bot-outlook-new-email-routine",
-    "enabled": true,
+    "enabled": false,
     "number": "048",
     "categoryId": "bot-practice",
     "category": "场景实战",
