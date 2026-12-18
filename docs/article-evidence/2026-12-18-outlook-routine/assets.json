@@ -1,0 +1,28 @@
+{
+  "cover": {
+    "url": "https://cdn.pingcode.ai/site/gb/article-images/2026-12-18/grok-bot-outlook-new-email-routine/cover-new.webp?v=2264454f9aa5",
+    "format": "webp",
+    "dimensions": "1600x901",
+    "bytes": 66886,
+    "sha256": "2264454f9aa51cfa26921e30e2dc238298a2af38fe60a3730a795fe811479993"
+  },
+  "inline": [
+    {
+      "url": "https://cdn.pingcode.ai/site/gb/article-images/2026-12-18/grok-bot-outlook-new-email-routine/routine-result.webp?v=0af3fd5c0690",
+      "format": "webp",
+      "dimensions": "1200x1400",
+      "bytes": 139270,
+      "sha256": "0af3fd5c0690df9d980772e10f8a20fdebc41aa3551cc2a9d1d9806f6f26538f"
+    },
+    {
+      "url": "https://cdn.pingcode.ai/site/gb/article-images/2026-12-18/grok-bot-outlook-new-email-routine/connector-1797578519377-9ceb7452.webp?v=084c68825227",
+      "format": "webp",
+      "dimensions": "1400x840",
+      "bytes": 14482,
+      "sha256": "084c68825227535bc761112e6f75be720b5bb4477b0776875b7bd7ac65746fcd"
+    }
+  ],
+  "bucket": "pingcode",
+  "domain": "https://cdn.pingcode.ai",
+  "prefix": "site/gb/article-images/2026-12-18/grok-bot-outlook-new-email-routine"
+}

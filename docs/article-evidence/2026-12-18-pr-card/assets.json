@@ -1,0 +1,25 @@
+{
+  "status": "uploaded-and-verified",
+  "targetBucket": "pingcode",
+  "targetDomain": "https://cdn.pingcode.ai",
+  "targetPrefix": "site/gb/article-images/2026-12-18",
+  "cover": {
+    "url": "https://cdn.pingcode.ai/site/gb/article-images/2026-12-18/1797587177619-37cc0316.webp?v=6c7519ef30d7",
+    "contentType": "image/webp",
+    "sizeBytes": 33072,
+    "sha256": "6c7519ef30d724c175ad034856fdf31cb16461028b22f62b4a0276d7f74aefe7",
+    "description": "主题示意封面，图内标明非客户端截图"
+  },
+  "operationScreenshot": {
+    "url": "https://cdn.pingcode.ai/site/gb/article-images/2026-12-18/1797587195109-fd6c013b.webp?v=72e39276aecc",
+    "contentType": "image/webp",
+    "sizeBytes": 62276,
+    "sha256": "72e39276aecc98f99883eff1fe50eda6b027398746e2097d9a669ea4c08e9015",
+    "description": "本机 Grok Bot 1.11.3 回复公开 PR 链接的截图；客户端未渲染 PR 卡片"
+  },
+  "verification": {
+    "httpStatus": 200,
+    "referer": "https://grokbotai.fun/",
+    "sha256MatchedDownloadedContent": true
+  }
+}
