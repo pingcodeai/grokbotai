@@ -1,0 +1,13 @@
+{
+  "status": "uploaded-and-verified",
+  "targetBucket": "pingcode",
+  "targetDomain": "https://cdn.pingcode.ai",
+  "targetPrefix": "site/gb/article-images/2026-12-17/grok-bot-build-publish-web-app-app-secrets",
+  "cover": "https://cdn.pingcode.ai/site/gb/article-images/2026-12-18/grok-bot-build-publish-web-app-app-secrets/cover.webp?v=790f80dec063",
+  "assets": {
+    "process": "https://cdn.pingcode.ai/site/gb/article-images/2026-12-17/grok-bot-build-publish-web-app-app-secrets/01-process.webp?v=679cad27ab6e",
+    "desktop": "https://cdn.pingcode.ai/site/gb/article-images/2026-12-17/grok-bot-build-publish-web-app-app-secrets/02-desktop.webp?v=9de777f72499",
+    "mobile": "https://cdn.pingcode.ai/site/gb/article-images/2026-12-17/grok-bot-build-publish-web-app-app-secrets/03-mobile.webp?v=a36112c2d917",
+    "progress": "https://cdn.pingcode.ai/site/gb/article-images/2026-12-17/grok-bot-build-publish-web-app-app-secrets/04-progress.webp?v=76486fd8517c"
+  }
+}
