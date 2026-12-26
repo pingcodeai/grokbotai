@@ -52,6 +52,118 @@ export const legacyCategoryIds: Record<string, string> = {
 
 export const articles: Article[] = [
   {
+    "slug": "grok-bot-login-no-access-account-plan-check",
+    "enabled": true,
+    "number": "049",
+    "categoryId": "troubleshooting",
+    "category": "问题排查",
+    "title": "Grok Bot 登录后没有权限？先核对账号和套餐关联",
+    "description": "登录成功不等于已获得 Grok Bot 权限。按账号、套餐和旧账号关联逐项检查，避免误买套餐或把订阅绑定到错误账号。",
+    "date": "2026-12-26",
+    "displayDate": "2026.12.26",
+    "readingTime": 7,
+    "image": "/article-images/grok-bot-account-access-cover.webp",
+    "imageAlt": "Grok Bot 登录后没有访问权限的排查封面，提示检查登录账号、套餐资格和旧账号关联",
+    "inlineImageLoading": "eager",
+    "markdown": `# Grok Bot 登录后没有权限？先核对账号和套餐关联
+
+能打开 Grok Bot、完成网页登录，却看到“没有访问权限”，通常需要分开检查两件事：当前登录的是哪个账号，以及这个账号通过什么方式获得 Grok Bot 资格。登录只完成身份验证，不会自动把 X、Grok 和 Grok Build 账号合并，也不会替你切换套餐。
+
+下面按官方登录说明和 FAQ 整理检查顺序。入口和套餐以你自己的账户页面显示为准。
+
+## 先分清登录、套餐资格和账号关联
+
+| 当前状态 | 实际表示什么 | 下一步核对 |
+| --- | --- | --- |
+| 能完成网页登录 | 身份验证成功 | 确认登录的是预期账号 |
+| 登录后仍提示无权限 | 当前账号可能没有 Bot 资格，或资格来自另一账号 | 检查套餐与账号来源 |
+| 页面要求 Link Grok Account | 旧版 Grok 方案需要把资格关联到 Grok Build 账号 | 先核对两边账号再关联 |
+| 提示账号已关联到其他 Grok Build 账号 | 资格已经连到另一个目标账号 | 联系官方支持，不要继续反复关联 |
+
+## 本机演示：先把现象和待确认项分开
+
+为了确认这套排查方法是否容易执行，我在本机 Grok Bot 中提供了三个虚构案例：登录成功但方案不包含 Grok Bot、手机端和桌面端使用了不同邮箱，以及旧订阅已关联至其他 Grok Build 账号。我要求它只整理现有材料，不联网、不读取账号设置，也不补写故障原因。
+
+~~~text
+请把下面三个虚构案例整理成表格，列出“已知现象、下一步核对、不能据此判断的事”，再给一份支持请求信息清单。
+信息不足处写“待确认”，不要补造具体账号或故障原因。
+~~~
+
+![本机 Grok Bot 根据虚构的账号与套餐案例整理核对表和支持请求清单](\/article-images/grok-bot-account-access-demo.webp)
+
+*图：本机 Grok Bot 的真实回复截图。画面只保留案例 B、案例 C 和支持请求清单；案例内容均为虚构，没有读取真实账号或套餐信息。*
+
+这次输出把“已知现象”和“还不能判断的事”分开了。例如，两端邮箱不同，并不能直接证明它们本应使用同一个邮箱；看到旧订阅关联提示，也不能据此判断订阅属于谁或当前账号能否使用。这样的整理适合用来准备排查材料，但最终仍要回到账户页面和官方支持流程核对。
+
+## 第一步：确认所有设备用的是同一个账号
+
+Grok Bot 使用共享的 SpaceXSI 登录流程，没有单独一套 Grok Bot 登录账号。桌面端、网页和手机端要使用同一个 Grok Build 账号；手机端获得的访问资格会随这个账号同步。
+
+在 iPhone 上，登录页可能显示 Google、Apple 或邮箱等选项；若设备上已登录 X 或 Grok 应用，也可能出现“以当前账号继续”。Android 会在浏览器中完成登录。看见熟悉的头像或邮箱时仍要核对完整账号，因为手机自动带出的账号不一定是你购买订阅的那个。
+
+如果你有多个邮箱或多个 X/Grok 账号，先退出，再从 Grok Bot 应用重新开始登录流程，并在浏览器每一步都选对账号。不要仅凭登录成功判断权限已正确带入。
+
+## 第二步：按自己的订阅类型检查资格
+
+新用户的 The X Subscription 中，Premium、Super 和 Ultra 包含 Grok Bot；Free 和 Plus 不包含。若你看到的是旧版 Grok Build 套餐，资格规则不同：旧版付费个人方案和 Teams 包含 Grok Bot；部分个人 SuperGrok 或 X Premium+ 订阅则需要关联到 Grok Build 账号。
+
+因此，看到无权限时不要先重复付款。先进入账户的订阅或用量页面，核对登录邮箱、当前方案以及管理页面显示的产品体系。The X Subscription 下无需额外关联 Grok 账号；旧版资格才可能需要 Link Grok Account。
+
+| 账户类型 | Grok Bot 资格检查 |
+| --- | --- |
+| The X Subscription | Premium、Super、Ultra 包含；Free、Plus 不包含 |
+| 旧版 Grok Build 个人方案 | 已付费方案包含，具体用量按账户显示 |
+| 旧版个人 SuperGrok / X Premium+ | 可能需要关联到目标 Grok Build 账号 |
+| 自助 Grok Business 席位 | 使用持有席位的 Grok 账号登录，不从套餐页关联 |
+
+这几类账户的用量页面和计费方式并不完全相同。不要只看名称相近就假定它们会自动叠加，也不要把 Grok 应用里的用量数字当作 Grok Bot 的用量。
+
+## 第三步：旧版账号关联前，先停下来核对
+
+如果页面要求关联 SuperGrok 或 X Premium+，先确认当前 Grok Build 账号和要授权的 Grok 账号都正确。官方 FAQ 说明，账号关联是永久的，用户不能自行解绑或转移。关联到错误账号后，需要联系支持，并提供收到关联的账号和本来应该关联的账号。
+
+关联入口可能出现在 Grok Bot 的 Get Started 页面或手机 paywall 页面。已经有访问权限、但想通过旧版订阅增加用量时，官方说明可在 **Settings → Usage & billing → Manage plan → Get access with Grok** 查看入口。具体显示条件以当前账户为准。
+
+如果完成关联后客户端还没有更新状态，按页面提示选择刷新状态或重新打开应用，再确认账号和资格状态。不要为了刷新状态再次购买，也不要对多个账号连续试绑。
+
+## 常见错误分别怎么处理
+
+### 登录循环，或浏览器完成后回不到应用
+
+确认使用的是最新客户端；从应用内重新启动登录，并完成浏览器里的全部提示。若有多个账号，逐项确认当前选择。仍失败时记录发生在哪个登录步骤及错误原文，再联系支持。
+
+### 已登录正确账号，但仍提示没有权限
+
+核对订阅类型和账号资格来源。The X Subscription 下检查是否为 Premium、Super 或 Ultra；旧版账户检查付费方案、团队席位或是否需要关联资格。然后查看 Grok Bot 自己的 **Settings → Usage & billing**，不要用另一个产品的用量页面代替。
+
+### 提示 Grok 账号已关联到别的 Grok Build 账号
+
+官方说明这类情况需要联系支持。准备 Grok Build 账号邮箱和 Grok 账号邮箱，以及完整错误提示；不要在聊天、截图或工单中提供密码、验证码、恢复代码或访问令牌。
+
+### App Store / Google Play 已付款，但应用仍无权限
+
+先确认商店购买对应的产品和账号，再核对 Grok Bot 中当前登录的 Grok Build 账号。商店订阅、Grok 账号关联和 Grok Build 账户是不同的对象；只看到扣款记录并不能证明这笔资格已经带到当前登录账号。保留订单和错误信息，按官方支持流程查询。
+
+## 联系支持前，整理这些信息
+
+- 发生问题的平台、客户端版本和具体时间。
+- Grok Build 账号邮箱，以及需要关联时对应的 Grok 账号邮箱。
+- 页面显示的完整错误文字和一张裁掉私人内容的截图。
+- 你依次尝试过的步骤，以及卡在登录、资格识别还是账号关联阶段。
+- 若使用商店订阅，附订单编号或购买凭证；不要附密码、验证码或完整支付资料。
+
+官方支持文档要求报告登录错误时提供账号邮箱、错误原文、平台与版本、错误截图和已尝试步骤。资料齐全，支持人员更容易判断问题是在登录回跳、套餐资格还是账号关联。
+
+## 官方资料
+
+- [Grok Bot sign-in：登录流程和支持信息](https://docs.grok.com/x-subscription/grok-bot-sign-in)
+- [Grok Bot FAQ：套餐资格、账号关联与用量](https://docs.grok.com/grok-bot/faq)
+- [Grok Bot for mobile：手机端登录步骤](https://docs.grok.com/grok-bot/mobile)
+- [Troubleshooting：登录和账号关联问题](https://docs.grok.com/grok-bot/troubleshooting)
+
+查阅日期：2026 年 12 月 26 日。本文依据官方文档和本机 Grok Bot 演示整理；演示案例为虚构内容，没有登录账号、执行账号关联或验证付费资格。`
+  },
+  {
     "slug": "grok-bot-outlook-new-email-routine",
     "enabled": true,
     "number": "048",
