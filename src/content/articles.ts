@@ -711,6 +711,8 @@ articles.unshift(
     "displayDate": "2026.12.23",
     "readingTime": 6,
     "format": "markdown",
+    "image": "https://cdn.pingcode.ai/site/gb/article-images/2026-12-26/1798269224365-0288365a.webp?v=ef51c1c6c919",
+    "imageAlt": "Grok Bot 加入 iMessage 群聊并协助安排聚会的文章封面",
     "markdown": `# Grok Bot 加入 iMessage 群聊后，怎么用才不打扰聊天？
 
 群聊里最怕多一个人不断插话。Grok Bot 进群后，比较合适的用法是把它当成临时帮手：需要整理信息时叫它做一件具体的事，结果出来后由群友接着讨论。
