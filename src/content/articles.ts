@@ -62,7 +62,7 @@ export const articles: Article[] = [
     "date": "2026-12-26",
     "displayDate": "2026.12.26",
     "readingTime": 7,
-    "image": "/article-images/grok-bot-account-access-cover.webp",
+    "image": "https://cdn.pingcode.ai/site/gb/article-images/2026-12-27/1798365571014-acd5dd27.webp?v=1abfe85178e3",
     "imageAlt": "Grok Bot 登录后没有访问权限的排查封面，提示检查登录账号、套餐资格和旧账号关联",
     "inlineImageLoading": "eager",
     "markdown": `# Grok Bot 登录后没有权限？先核对账号和套餐关联
