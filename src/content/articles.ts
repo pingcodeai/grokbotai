@@ -89,7 +89,7 @@ export const articles: Article[] = [
 信息不足处写“待确认”，不要补造具体账号或故障原因。
 ~~~
 
-![本机 Grok Bot 根据虚构的账号与套餐案例整理核对表和支持请求清单](\/article-images/grok-bot-account-access-demo.webp)
+![本机 Grok Bot 根据虚构的账号与套餐案例整理核对表和支持请求清单](/article-images/grok-bot-account-access-demo.webp)
 
 *图：本机 Grok Bot 的真实回复截图。画面只保留案例 B、案例 C 和支持请求清单；案例内容均为虚构，没有读取真实账号或套餐信息。*
 
