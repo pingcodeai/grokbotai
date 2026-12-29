@@ -70,6 +70,14 @@ build/
 notes/
 output/
 
+# 本地图片生成与上传辅助脚本（不入库）
+/scripts/create-*-cover*.*
+/scripts/generate-*-cover*.*
+/scripts/render-*-cover*.*
+/scripts/*image-upload*.*
+/scripts/upload-image*.*
+/scripts/upload-*-image*.*
+
 # ============================================
 # 测试与缓存
 # ============================================
